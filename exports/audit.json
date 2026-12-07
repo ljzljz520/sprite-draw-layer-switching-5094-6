@@ -1,0 +1,481 @@
+{
+ "poses": {
+  "0": {
+   "frame": 0,
+   "left_chain": [
+    [
+     165,
+     140
+    ],
+    [
+     145,
+     200
+    ],
+    [
+     150,
+     268
+    ]
+   ],
+   "right_chain": [
+    [
+     235,
+     140
+    ],
+    [
+     255,
+     200
+    ],
+    [
+     250,
+     268
+    ]
+   ],
+   "hat_holder": "right_arm",
+   "hat_grip": "back",
+   "prop_holder": "left_arm",
+   "note": "start: hat behind the body, arms at rest"
+  },
+  "1": {
+   "frame": 1,
+   "left_chain": [
+    [
+     165,
+     140
+    ],
+    [
+     185,
+     175
+    ],
+    [
+     208,
+     218
+    ]
+   ],
+   "right_chain": [
+    [
+     235,
+     140
+    ],
+    [
+     215,
+     175
+    ],
+    [
+     192,
+     218
+    ]
+   ],
+   "hat_holder": "right_arm",
+   "hat_grip": "back",
+   "prop_holder": "left_arm",
+   "note": "arms cross while the hat is lifted behind the body"
+  },
+  "2": {
+   "frame": 2,
+   "left_chain": [
+    [
+     165,
+     140
+    ],
+    [
+     185,
+     175
+    ],
+    [
+     208,
+     218
+    ]
+   ],
+   "right_chain": [
+    [
+     235,
+     140
+    ],
+    [
+     215,
+     175
+    ],
+    [
+     192,
+     218
+    ]
+   ],
+   "hat_holder": "right_arm",
+   "hat_grip": "back",
+   "prop_holder": "left_arm",
+   "note": "pre-cut: holder's back grip, right forearm in front"
+  },
+  "3": {
+   "frame": 3,
+   "left_chain": [
+    [
+     165,
+     140
+    ],
+    [
+     185,
+     175
+    ],
+    [
+     208,
+     218
+    ]
+   ],
+   "right_chain": [
+    [
+     235,
+     140
+    ],
+    [
+     215,
+     175
+    ],
+    [
+     192,
+     218
+    ]
+   ],
+   "hat_holder": "right_arm",
+   "hat_grip": "back",
+   "prop_holder": "left_arm",
+   "note": "CUT CENTRE: holder swap and grip back->front, same visible pose"
+  },
+  "4": {
+   "frame": 4,
+   "left_chain": [
+    [
+     165,
+     140
+    ],
+    [
+     185,
+     175
+    ],
+    [
+     208,
+     218
+    ]
+   ],
+   "right_chain": [
+    [
+     235,
+     140
+    ],
+    [
+     215,
+     175
+    ],
+    [
+     192,
+     218
+    ]
+   ],
+   "hat_holder": "left_arm",
+   "hat_grip": "front",
+   "prop_holder": "left_arm",
+   "note": "post-cut: partner's front grip, same visible pose"
+  },
+  "5": {
+   "frame": 5,
+   "left_chain": [
+    [
+     165,
+     140
+    ],
+    [
+     185,
+     175
+    ],
+    [
+     208,
+     218
+    ]
+   ],
+   "right_chain": [
+    [
+     235,
+     140
+    ],
+    [
+     215,
+     175
+    ],
+    [
+     192,
+     218
+    ]
+   ],
+   "hat_holder": "left_arm",
+   "hat_grip": "front",
+   "prop_holder": "left_arm",
+   "note": "hat now offered in front of the chest"
+  },
+  "6": {
+   "frame": 6,
+   "left_chain": [
+    [
+     165,
+     140
+    ],
+    [
+     185,
+     175
+    ],
+    [
+     208,
+     218
+    ]
+   ],
+   "right_chain": [
+    [
+     235,
+     140
+    ],
+    [
+     215,
+     175
+    ],
+    [
+     192,
+     218
+    ]
+   ],
+   "hat_holder": "left_arm",
+   "hat_grip": "front",
+   "prop_holder": "left_arm",
+   "note": "receiving arm steadies the hat"
+  },
+  "7": {
+   "frame": 7,
+   "left_chain": [
+    [
+     165,
+     140
+    ],
+    [
+     145,
+     200
+    ],
+    [
+     150,
+     268
+    ]
+   ],
+   "right_chain": [
+    [
+     235,
+     140
+    ],
+    [
+     255,
+     200
+    ],
+    [
+     250,
+     268
+    ]
+   ],
+   "hat_holder": "left_arm",
+   "hat_grip": "front",
+   "prop_holder": "right_arm",
+   "note": "handoff complete, arms lower"
+  }
+ },
+ "constraints": [],
+ "frames": {
+  "0": {
+   "order": [
+    "hat_brim",
+    "hat_crown",
+    "torso",
+    "right_arm",
+    "left_arm",
+    "prop"
+   ],
+   "trace": {
+    "hat_brim": "rank 0 via geometry: static depth 4.00",
+    "hat_crown": "rank 1 via geometry: static depth 4.50",
+    "torso": "rank 2 via geometry: static depth 10.00",
+    "right_arm": "rank 3 via geometry: static depth 20.00",
+    "left_arm": "rank 4 via geometry: static depth 20.50",
+    "prop": "rank 5 via geometry: static depth 42.00"
+   },
+   "crossing": null
+  },
+  "1": {
+   "order": [
+    "hat_brim",
+    "hat_crown",
+    "torso",
+    "left_arm",
+    "right_arm",
+    "prop"
+   ],
+   "trace": {
+    "hat_brim": "rank 0 via geometry: depth sample at crossing: left=29.91 (t=0.65), right=32.91 (u=0.65)",
+    "hat_crown": "rank 1 via geometry: depth sample at crossing: left=29.91 (t=0.65), right=32.91 (u=0.65)",
+    "torso": "rank 2 via geometry: depth sample at crossing: left=29.91 (t=0.65), right=32.91 (u=0.65)",
+    "left_arm": "rank 3 via geometry: depth sample at crossing: left=29.91 (t=0.65), right=32.91 (u=0.65)",
+    "right_arm": "rank 4 via geometry: depth sample at crossing: left=29.91 (t=0.65), right=32.91 (u=0.65)",
+    "prop": "rank 5 via geometry: depth sample at crossing: left=29.91 (t=0.65), right=32.91 (u=0.65)"
+   },
+   "crossing": {
+    "point": [
+     200.0,
+     203.04347826086956
+    ],
+    "t": 0.6521739130434782,
+    "u": 0.6521739130434782
+   }
+  },
+  "2": {
+   "order": [
+    "hat_brim",
+    "hat_crown",
+    "torso",
+    "left_arm",
+    "right_arm",
+    "prop"
+   ],
+   "trace": {
+    "hat_brim": "rank 0 via geometry: depth sample at crossing: left=29.91 (t=0.65), right=32.91 (u=0.65)",
+    "hat_crown": "rank 1 via geometry: depth sample at crossing: left=29.91 (t=0.65), right=32.91 (u=0.65)",
+    "torso": "rank 2 via geometry: depth sample at crossing: left=29.91 (t=0.65), right=32.91 (u=0.65)",
+    "left_arm": "rank 3 via geometry: depth sample at crossing: left=29.91 (t=0.65), right=32.91 (u=0.65)",
+    "right_arm": "rank 4 via geometry: depth sample at crossing: left=29.91 (t=0.65), right=32.91 (u=0.65)",
+    "prop": "rank 5 via geometry: depth sample at crossing: left=29.91 (t=0.65), right=32.91 (u=0.65)"
+   },
+   "crossing": {
+    "point": [
+     200.0,
+     203.04347826086956
+    ],
+    "t": 0.6521739130434782,
+    "u": 0.6521739130434782
+   }
+  },
+  "3": {
+   "order": [
+    "hat_brim",
+    "hat_crown",
+    "torso",
+    "right_arm",
+    "left_arm",
+    "prop"
+   ],
+   "trace": {
+    "hat_brim": "rank 0 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "hat_crown": "rank 1 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "torso": "rank 2 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "right_arm": "rank 3 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "left_arm": "rank 4 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "prop": "rank 5 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)"
+   },
+   "crossing": {
+    "point": [
+     200.0,
+     203.04347826086956
+    ],
+    "t": 0.6521739130434782,
+    "u": 0.6521739130434782
+   }
+  },
+  "4": {
+   "order": [
+    "torso",
+    "right_arm",
+    "left_arm",
+    "hat_brim",
+    "hat_crown",
+    "prop"
+   ],
+   "trace": {
+    "torso": "rank 0 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "right_arm": "rank 1 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "left_arm": "rank 2 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "hat_brim": "rank 3 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "hat_crown": "rank 4 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "prop": "rank 5 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)"
+   },
+   "crossing": {
+    "point": [
+     200.0,
+     203.04347826086956
+    ],
+    "t": 0.6521739130434782,
+    "u": 0.6521739130434782
+   }
+  },
+  "5": {
+   "order": [
+    "torso",
+    "right_arm",
+    "left_arm",
+    "hat_brim",
+    "hat_crown",
+    "prop"
+   ],
+   "trace": {
+    "torso": "rank 0 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "right_arm": "rank 1 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "left_arm": "rank 2 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "hat_brim": "rank 3 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "hat_crown": "rank 4 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "prop": "rank 5 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)"
+   },
+   "crossing": {
+    "point": [
+     200.0,
+     203.04347826086956
+    ],
+    "t": 0.6521739130434782,
+    "u": 0.6521739130434782
+   }
+  },
+  "6": {
+   "order": [
+    "torso",
+    "right_arm",
+    "left_arm",
+    "hat_brim",
+    "hat_crown",
+    "prop"
+   ],
+   "trace": {
+    "torso": "rank 0 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "right_arm": "rank 1 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "left_arm": "rank 2 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "hat_brim": "rank 3 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "hat_crown": "rank 4 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)",
+    "prop": "rank 5 via geometry: depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)"
+   },
+   "crossing": {
+    "point": [
+     200.0,
+     203.04347826086956
+    ],
+    "t": 0.6521739130434782,
+    "u": 0.6521739130434782
+   }
+  },
+  "7": {
+   "order": [
+    "torso",
+    "right_arm",
+    "left_arm",
+    "hat_brim",
+    "hat_crown",
+    "prop"
+   ],
+   "trace": {
+    "torso": "rank 0 via geometry: static depth 10.00",
+    "right_arm": "rank 1 via geometry: static depth 20.00",
+    "left_arm": "rank 2 via geometry: static depth 20.50",
+    "hat_brim": "rank 3 via geometry: static depth 40.00",
+    "hat_crown": "rank 4 via geometry: static depth 40.50",
+    "prop": "rank 5 via geometry: static depth 42.00"
+   },
+   "crossing": null
+  }
+ }
+}

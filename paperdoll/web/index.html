@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>纸偶动画编辑器 · 绘制层交换</title>
+<style>
+  :root { --ink:#2b2320; --paper:#fbf7f0; --accent:#a3502d; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "PingFang SC","Microsoft YaHei",sans-serif;
+         background:var(--paper); color:var(--ink); display:flex;
+         flex-direction:column; height:100vh; }
+  header { padding:10px 16px; background:#33272a; color:#f7efe6;
+           display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:17px; margin:0; font-weight:600; }
+  main { flex:1; display:flex; min-height:0; }
+  .stage { flex:1.4; padding:12px; display:flex; flex-direction:column;
+           align-items:center; justify-content:center; min-width:0; }
+  canvas { background:#fff; border:1px solid #d8cfc4; border-radius:8px;
+           box-shadow:0 2px 10px rgba(0,0,0,.08); touch-action:none; }
+  .panel { flex:1; min-width:340px; max-width:520px; overflow-y:auto;
+           padding:12px 16px; border-left:1px solid #e0d7cc; background:#fffdf8; }
+  button, select { font:inherit; padding:5px 10px; border-radius:6px;
+           border:1px solid #b9ab9c; background:#fff; cursor:pointer; }
+  button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .row { display:flex; gap:8px; flex-wrap:wrap; margin:8px 0; align-items:center; }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th,td { border:1px solid #e2d9ce; padding:4px 6px; text-align:left; }
+  th { background:#f3ece2; }
+  tr.selected td { background:#ffe9d6; }
+  .tag { font-size:11px; padding:1px 6px; border-radius:10px; }
+  .tag.geometry { background:#dcebff; }
+  .tag.constraint { background:#ffe3c2; }
+  .tag.static { background:#e8e8e8; }
+  .box { border:1px solid #e2d9ce; border-radius:8px; padding:10px;
+         margin:10px 0; background:#fff; }
+  .box h2 { font-size:14px; margin:0 0 6px; }
+  .muted { color:#7a6f66; font-size:12px; }
+  pre { white-space:pre-wrap; word-break:break-word; font-size:12px;
+        background:#f6f1e9; padding:8px; border-radius:6px; max-height:220px;
+        overflow:auto; }
+  #scrub { width:100%; }
+  .pill { font-size:12px; padding:2px 8px; border-radius:12px;
+          background:#eee4d7; }
+  .ok { color:#1f7a36; } .bad { color:#b4231f; }
+</style>
+</head>
+<body>
+<header>
+  <h1>纸偶动画编辑器 · 绘制层交换</h1>
+  <label>样例
+    <select id="scene">
+      <option value="handoff">帽子交接（剪走正中格）</option>
+      <option value="cross">前臂连续跨过胸前两次</option>
+    </select>
+  </label>
+  <span class="pill" id="framePill">帧 0</span>
+  <button id="playBtn">播放</button>
+  <button id="reverseBtn">逆播重建</button>
+  <button id="exportBtn" class="primary">导出交接帧与审计</button>
+</header>
+<main>
+  <section class="stage">
+    <canvas id="cv" width="400" height="400"></canvas>
+    <div class="row" style="max-width:420px;width:100%">
+      <input id="scrub" type="range" min="0" max="8" value="0">
+    </div>
+    <p class="muted" id="hint">拖动任意手腕越过躯干，制造前臂交叉；点击人偶部位可查看该层来源。</p>
+  </section>
+  <aside class="panel">
+    <div class="box">
+      <h2>遮挡层次表（后 → 前）</h2>
+      <table id="layerTable"><thead><tr>
+        <th>秩</th><th>部位</th><th>几何深度</th><th>来源</th><th>决定细节</th>
+      </tr></thead><tbody></tbody></table>
+      <p class="muted" id="sourceNote"></p>
+    </div>
+    <div class="box">
+      <h2>选中部位溯源</h2>
+      <pre id="trace">（在画布上点击人偶部位）</pre>
+    </div>
+    <div class="box">
+      <h2>帽沿覆盖核验</h2>
+      <div class="row">
+        <button id="brimBtn">检查哪只手盖住帽沿</button>
+        <span id="brimResult" class="muted"></span>
+      </div>
+    </div>
+    <div class="box">
+      <h2>同一放映格的两次换层</h2>
+      <div class="row">
+        <label>裁决 <select id="policy">
+          <option value="time">按时间</option>
+          <option value="pose">按姿态</option>
+        </select></label>
+        <button id="doubleBtn">序列化双换层</button>
+      </div>
+      <pre id="doubleOut">（需要同一格内存在两个换层事件）</pre>
+    </div>
+    <div class="box">
+      <h2>动作段与无环约束</h2>
+      <div id="segments" class="muted">暂无动作段；拖臂交叉后自动生成。</div>
+      <div class="row"><button id="validateBtn">核验无环合法排序</button>
+        <span id="validateOut"></span></div>
+    </div>
+    <div class="box">
+      <h2>换层统计 / 不闪回</h2>
+      <div class="row"><button id="scrubBtn">来回拖动计数</button>
+        <span id="scrubOut" class="muted"></span></div>
+      <div class="row"><button id="flashBtn">检查不闪回</button>
+        <span id="flashOut" class="muted"></span></div>
+    </div>
+    <div class="box">
+      <h2>原值回查（审计）</h2>
+      <pre id="audit">导出后可在此回查本次编辑使用的原始姿态值。</pre>
+    </div>
+  </aside>
+</main>
+<script>
+const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+let state = null, frame = 0, playTimer = null;
+const $ = id => document.getElementById(id);
+
+async function loadState(scene) {
+  state = await (await fetch("/api/state?scene=" + scene)).json();
+  $("scrub").max = state.frames.length - 1;
+  $("sourceNote").textContent = state.source_note;
+  render();
+}
+
+function currentFrame() { return state.frames[frame]; }
+
+function render() {
+  const f = currentFrame();
+  $("framePill").textContent = "帧 " + f.frame + " · " + (f.pose.note || "");
+  const img = new Image();
+  img.onload = () => { ctx.clearRect(0,0,400,400); ctx.drawImage(img,0,0);
+    drawCrossMarker(f); drawGripMarkers(f); };
+  img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(f.svg);
+  const tb = $("layerTable").querySelector("tbody");
+  tb.innerHTML = "";
+  f.layer_table.forEach(e => {
+    const tr = document.createElement("tr");
+    tr.dataset.part = e.part;
+    tr.innerHTML = `<td>${e.rank}</td><td>${e.part}</td>
+      <td>${e.geometric_depth}</td>
+      <td><span class="tag ${e.source}">${e.source}</span></td>
+      <td>${e.detail}</td>`;
+    tr.onclick = () => tracePart(e.part);
+    tb.appendChild(tr);
+  });
+  $("segments").innerHTML = state.segments.length
+    ? state.segments.map(s => `<div>${s.seg_id}: 帧${s.start}-${s.end}，
+       前=${s.front} 后=${s.back}<br><span class="muted">${s.reason}</span></div>`)
+      .join("")
+    : "暂无动作段；拖臂交叉后自动生成。";
+}
+
+function drawCrossMarker(f) {
+  if (!f.crossing) return;
+  const [x,y] = f.crossing.point;
+  ctx.strokeStyle = "#d12"; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.arc(x,y,7,0,7); ctx.stroke();
+}
+function drawGripMarkers(f) {
+  const p = f.pose;
+  [[p.left_chain[2],"L"],[p.right_chain[2],"R"]].forEach(([pt,label])=>{
+    ctx.fillStyle="rgba(0,90,200,.55)";
+    ctx.beginPath(); ctx.arc(pt[0],pt[1],4,0,7); ctx.fill();
+    ctx.fillStyle="#035"; ctx.font="11px sans-serif";
+    ctx.fillText(label,pt[0]+6,pt[1]-6);
+  });
+}
+
+// ---- drag an arm wrist across the torso -------------------------------
+let dragArm = null;
+function evtPos(e) {
+  const r = cv.getBoundingClientRect();
+  const src = e.touches ? e.touches[0] : e;
+  return [(src.clientX-r.left)*400/r.width,
+          (src.clientY-r.top)*400/r.height];
+}
+function hitWrist(pos) {
+  const p = currentFrame().pose;
+  for (const [arm,chain] of [["left_arm",p.left_chain],
+                             ["right_arm",p.right_chain]]) {
+    const w = chain[2];
+    if (Math.hypot(w[0]-pos[0],w[1]-pos[1]) < 16) return arm;
+  }
+  return null;
+}
+cv.addEventListener("pointerdown", e => {
+  const pos = evtPos(e); dragArm = hitWrist(pos);
+  if (!dragArm) clickTrace(pos);
+});
+cv.addEventListener("pointermove", e => {
+  if (!dragArm) return;
+  cv.style.cursor = "grabbing";
+});
+cv.addEventListener("pointerup", async e => {
+  if (!dragArm) return;
+  const [x,y] = evtPos(e);
+  const r = await fetch("/api/drag", {method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({frame, arm: dragArm, x, y})});
+  const data = await r.json();
+  dragArm = null; cv.style.cursor = "";
+  if (data.ok) { state = data.state; render(); }
+  else alert("拖动被拒绝: " + data.error);
+});
+
+async function clickTrace(pos) {
+  // position-aware selection: walk the layer table front -> back and use
+  // the SVG polygons to find the topmost part actually under the click
+  const f = currentFrame();
+  const doc = new DOMParser().parseFromString(f.svg, "image/svg+xml");
+  const polys = Array.from(doc.querySelectorAll("polygon"));
+  const rankOf = {};
+  f.layer_table.forEach(e => { rankOf[e.part] = e.rank; });
+  let hit = null, hitRank = -1;
+  for (const poly of polys) {
+    const part = poly.dataset.part;
+    const base = part.endsWith("_hand") ? part.replace("_hand", "") : part;
+    if (!pointInPolygon(pos, poly.points)) continue;
+    const rank = rankOf[base];
+    if (rank !== undefined && rank > hitRank) { hit = base; hitRank = rank; }
+  }
+  if (!hit) { $("trace").textContent = "该位置没有可选中的部位。"; return; }
+  const r = await fetch("/api/trace", {method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({frame, part: hit})});
+  const t = await r.json();
+  $("trace").textContent = JSON.stringify(t, null, 1);
+  document.querySelectorAll("#layerTable tr").forEach(tr =>
+    tr.classList.toggle("selected", tr.dataset.part === hit));
+}
+
+function pointInPolygon(p, pts) {
+  const a = Array.from(pts).map(s => s.split(",").map(Number));
+  let inside = false;
+  for (let i=0,j=a.length-1;i<a.length;j=i++) {
+    const [xi,yi]=a[i],[xj,yj]=a[j];
+    if ((yi>p[1])!==(yj>p[1]) &&
+        p[0] < (xj-xi)*(p[1]-yi)/(yj-yi)+xi) inside=!inside;
+  }
+  return inside;
+}
+function tracePart(part) {
+  fetch("/api/trace", {method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({frame, part})})
+    .then(r => r.json()).then(t => {
+      $("trace").textContent = JSON.stringify(t, null, 1);
+    });
+}
+
+// ---- controls ----------------------------------------------------------
+$("scene").onchange = e => loadState(e.target.value);
+$("scrub").oninput = e => { frame = +e.target.value; render(); };
+$("playBtn").onclick = () => {
+  if (playTimer) { clearInterval(playTimer); playTimer = null; return; }
+  playTimer = setInterval(() => {
+    frame = (frame + 1) % state.frames.length;
+    $("scrub").value = frame; render();
+  }, 700);
+};
+$("reverseBtn").onclick = async () => {
+  const r = await fetch("/api/double-swap", {method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({frame, policy: $("policy").value})});
+  const d = await r.json();
+  $("doubleOut").textContent = JSON.stringify(d, null, 1);
+};
+$("brimBtn").onclick = async () => {
+  const d = await (await fetch("/api/brim?frame=" + frame)).json();
+  $("brimResult").innerHTML =
+    `盖住帽沿的手: <b>${d.covering_hand || "无"}</b><br>` +
+    `样本计数: ${JSON.stringify(d.coverage_counts)}`;
+};
+$("doubleBtn").onclick = $("reverseBtn").onclick;
+$("validateBtn").onclick = async () => {
+  const r = await fetch("/api/validate", {method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({frame})});
+  const d = await r.json();
+  $("validateOut").innerHTML = d.ok
+    ? '<span class="ok">无环，排序合法</span>'
+    : '<span class="bad">'+d.error+'</span>';
+};
+$("scrubBtn").onclick = async () => {
+  const d = await (await fetch("/api/scrub")).json();
+  $("scrubOut").textContent = "实际换层次数: " + d.swap_count;
+};
+$("flashBtn").onclick = () => {
+  const orders = {};
+  state.frames.forEach(f => orders[f.frame] = f.order);
+  const swapFrames = new Set(state.swaps.map(s => s.frame));
+  const flashes = [];
+  const fs = state.frames.map(f => f.frame);
+  for (let i=1;i<fs.length;i++) {
+    if (!swapFrames.has(fs[i])) {
+      const a = orders[fs[i-1]], b = orders[fs[i]];
+      const rel = o => o.indexOf("left_arm") < o.indexOf("right_arm");
+      if (rel(a) !== rel(b)) flashes.push([fs[i-1],fs[i]]);
+    }
+  }
+  $("flashOut").innerHTML = flashes.length
+    ? '<span class="bad">闪回: '+JSON.stringify(flashes)+'</span>'
+    : '<span class="ok">无闪回，遮挡交换保持新顺序</span>';
+};
+$("exportBtn").onclick = async () => {
+  const d = await (await fetch("/api/export", {method:"POST"})).json();
+  $("audit").textContent = JSON.stringify(
+    {handoff: d.handoff, audit_path: d.audit_path,
+     note: "审计文件含每帧原始姿态链、约束与决定轨迹"}, null, 1);
+};
+
+loadState("handoff");
+</script>
+</body>
+</html>
