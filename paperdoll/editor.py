@@ -13,6 +13,13 @@ from .model import (
     Pose,
     RIGHT_ARM,
 )
+from .binding import (
+    BookBinding,
+    RecheckGate,
+    binding_revealed_gesture,
+    match_skeleton_pose,
+    verify_folded_mockup,
+)
 from .occlusion import (
     Constraint,
     ConstraintGraph,
@@ -53,6 +60,113 @@ class PaperDollEditor:
         self.segments: List[ActionSegment] = []
         self.history: List[dict] = []
         self._result: Optional[SceneResult] = None
+        self._binding: Optional[BookBinding] = None
+        self._recheck_gate = RecheckGate(attempts_allowed=1)
+        self.binding()  # eager so every exported frame carries show-through
+
+    # ------------------------------------------------------------------
+    # Book binding / page-side show-through (装订与页侧透印)
+    # ------------------------------------------------------------------
+    def binding(self) -> BookBinding:
+        if self._binding is None:
+            self._binding = BookBinding(self.timeline)
+        return self._binding
+
+    def ghosts_for_frame(self, frame: int) -> List[dict]:
+        return [self._mark_dict(m)
+                for m in self.binding().marks_for_frame(frame)]
+
+    @staticmethod
+    def _mark_dict(m) -> dict:
+        return {
+            "mark_id": m.mark_id, "leaf_index": m.leaf_index,
+            "source_leaf": m.source_leaf, "source_frame": m.source_frame,
+            "kind": m.kind, "part_id": m.part_id, "points": m.points,
+            "rank": m.rank, "baked": m.baked, "solid": m.solid,
+            "note": m.note,
+        }
+
+    def set_binding_direction(self, direction: str) -> dict:
+        binding = self.binding()
+        binding.set_direction(direction)
+        self.history.append({"op": "set_binding_direction",
+                             "direction": direction})
+        self._result = None
+        return {"direction": binding.direction,
+                "handprints_remain_ghosts":
+                    binding.handprints_remain_ghosts()}
+
+    def set_show_through_policy(self, policy: str) -> dict:
+        binding = self.binding()
+        binding.set_policy(policy)
+        self.history.append({"op": "set_show_through_policy",
+                             "policy": policy})
+        return {"policy": binding.policy}
+
+    def bake_cover_ghosts(self) -> dict:
+        binding = self.binding()
+        baked = binding.bake_cover_ghosts()
+        self.history.append({"op": "bake_cover_ghosts", "baked": baked})
+        return {"baked": baked, "solid_marks": binding.solid_mark_ids(),
+                "handprints_remain_ghosts":
+                    binding.handprints_remain_ghosts()}
+
+    def folded_mockup_check(self) -> dict:
+        """Check post-binding leaf order and show-through placement against
+        the physical folded-leaf sample, including mislayering."""
+        binding = self.binding()
+        expected = [lf.index for lf in
+                    sorted(binding.leaves, key=lambda lf: lf.folded_order)]
+        check = verify_folded_mockup(binding, expected, first_solid_rank=0)
+        return {
+            "ok": check.ok, "detail": check.detail,
+            "expected_order": check.expected_order,
+            "actual_order": check.actual_order,
+            "mislayerings": [vars(v) for v in check.mislayerings],
+        }
+
+    def recheck_page_show_through(self) -> dict:
+        """The single supplementary verification allowed on this ticket."""
+        check = self._recheck_gate.recheck(self.folded_mockup_check)
+        return {"ok": check["ok"], "detail": check["detail"],
+                "rechecks_remaining": self._recheck_gate.remaining}
+
+    def rechecks_remaining(self) -> int:
+        return self._recheck_gate.remaining
+
+    def match_pose_to_frame(self, reference_frame: int,
+                            current_frame: int,
+                            tolerance: float = 2.0) -> dict:
+        """Frame-by-frame skeleton match against the same exposed paper
+        scene, returning the reference pose the GUI restores."""
+        binding = self.binding()
+        reference = self.timeline.poses[reference_frame]
+        current = self.timeline.poses[current_frame]
+        match = match_skeleton_pose(reference, current, tolerance)
+        return {
+            "reference_frame": reference_frame,
+            "current_frame": current_frame,
+            "matched": match.matched,
+            "max_distance": match.max_distance,
+            "joints": [vars(j) for j in match.joints],
+            "reference_skeleton": match.reference_skeleton(),
+            "handprint_marks": [
+                self._mark_dict(m)
+                for m in binding.handprints_for_frame(current_frame)],
+        }
+
+    def revealed_gesture(self, policy: Optional[str] = None) -> dict:
+        """Serialise the cell's double swaps and read the binding-revealed
+        gesture (the arm that ends in front) as the operator's choice."""
+        from .timeline import POLICY_TIME, Cell, resolve_double_swap
+        events = self.resolve().swaps
+        cell = Cell(0, events[-1].frame if events else 0)
+        cell.events = list(events)
+        ordered = resolve_double_swap(cell, policy or POLICY_TIME)
+        gesture = binding_revealed_gesture(ordered)
+        return {"policy": policy or POLICY_TIME,
+                "ordered_events": [vars(e) for e in ordered],
+                "revealed_gesture": gesture}
 
     # ------------------------------------------------------------------
     def drag_arm_across_torso(self, frame: int, arm_id: str,
@@ -210,9 +324,18 @@ class PaperDollEditor:
                     {"rank": e.rank, "part": e.part_id,
                      "source": e.source, "detail": e.detail}
                     for e in res.entries],
+                "ghosts": self.ghosts_for_frame(f),
                 "svg": self._svg_frame(pose, res),
             })
             payload["brim_coverage"][f] = self.engine.brim_coverage(pose)
+        payload["binding"] = {
+            "direction": self.binding().direction,
+            "policy": self.binding().policy,
+            "solid_marks": self.binding().solid_mark_ids(),
+            "handprints_remain_ghosts":
+                self.binding().handprints_remain_ghosts(),
+            "folded_mockup": self.folded_mockup_check(),
+        }
         with open(path, "w", encoding="utf-8") as fh:
             json.dump(payload, fh, indent=1)
         return {"path": path, "frames": len(payload["frames"])}
@@ -234,6 +357,7 @@ class PaperDollEditor:
         out = ['<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" '
                'viewBox="0 0 400 400">',
                '<rect width="400" height="400" fill="#fbf7f0"/>']
+        out.extend(self._ghost_svg(pose))
         for part in parts:
             for poly in part.polygons:
                 pts = " ".join(f"{x:.1f},{y:.1f}" for x, y in poly.points)
@@ -243,3 +367,26 @@ class PaperDollEditor:
                     f'fill="{poly.color}" stroke="#444" stroke-width="1"/>')
         out.append("</svg>")
         return "\n".join(out)
+
+    def _ghost_svg(self, pose) -> List[str]:
+        """Show-through overlay.  Ghosts render beneath every solid layer;
+        baked registration marks use solid ink, handprints stay faint so a
+        binding reversal can never print a隔页 hand as solid."""
+        binding = self._binding
+        if binding is None:
+            return []
+        out: List[str] = []
+        for mark in binding.marks_for_frame(pose.frame):
+            pts = " ".join(f"{x:.1f},{y:.1f}" for x, y in mark.points)
+            if mark.solid:
+                fill, opacity, stroke = "#8a6f52", "0.85", "#6b513a"
+            elif mark.is_handprint:
+                fill, opacity, stroke = "#7d5a48", "0.22", "none"
+            else:
+                fill, opacity, stroke = "#9aa0a6", "0.30", "none"
+            out.append(
+                f'<polygon data-ghost="{mark.mark_id}" data-kind="{mark.kind}" '
+                f'data-baked="{str(mark.baked).lower()}" data-rank="{mark.rank}" '
+                f'points="{pts}" fill="{fill}" fill-opacity="{opacity}" '
+                f'stroke="{stroke}" stroke-width="1" stroke-dasharray="4 3"/>')
+        return out

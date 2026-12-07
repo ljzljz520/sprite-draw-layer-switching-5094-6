@@ -13,6 +13,10 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 
 from .editor import EditorError, PaperDollEditor
+from .binding import (
+    RecheckExhausted,
+    triage_page_show_through,
+)
 from .occlusion import CycleError
 from .render import ORDERABLE
 from .timeline import (
@@ -62,11 +66,21 @@ def _scene_payload(session: Session) -> dict:
                     {"point": result.resolutions[f].crossing.point,
                      "t": result.resolutions[f].crossing.t,
                      "u": result.resolutions[f].crossing.u}),
+                "ghosts": ed.ghosts_for_frame(f),
                 "svg": ed._svg_frame(ed.timeline.poses[f],
                                      result.resolutions[f]),
             }
             for f in ed.timeline.frames
         ],
+        "binding": {
+            "direction": ed.binding().direction,
+            "policy": ed.binding().policy,
+            "rechecks_remaining": ed.rechecks_remaining(),
+            "solid_marks": ed.binding().solid_mark_ids(),
+            "handprints_remain_ghosts":
+                ed.binding().handprints_remain_ghosts(),
+            "folded_mockup": ed.folded_mockup_check(),
+        },
         "swaps": [dataclasses.asdict(s) for s in result.swaps],
         "cells": [
             {**c, "events": [dataclasses.asdict(e) for e in c["events"]]}
@@ -131,6 +145,22 @@ class Handler(BaseHTTPRequestHandler):
             flash = session.editor.no_flashback()
             self._json({"swap_count": count, "no_flashback": flash})
             return
+        if parsed.path == "/api/ghosts":
+            session = SESSIONS["default"]
+            frame = int(qs.get("frame", [0])[0])
+            self._json({"frame": frame,
+                        "ghosts": session.editor.ghosts_for_frame(frame)})
+            return
+        if parsed.path == "/api/triage":
+            session = SESSIONS["default"]
+            ed = session.editor
+            fold = ed.folded_mockup_check()
+            jacket_ok = bool(ed.binding().marks) and fold["ok"]
+            self._json(triage_page_show_through(
+                jacket_implemented=bool(ed.binding().marks),
+                jacket_fold_check_ok=fold["ok"],
+                current_deadline=qs.get("deadline", ["normal"])[0]))
+            return
         self._json({"error": "not found"}, 404)
 
     def do_POST(self) -> None:
@@ -194,8 +224,33 @@ class Handler(BaseHTTPRequestHandler):
                             "audit_path": audit})
             elif parsed.path == "/api/trace":
                 self._json(ed.trace_at(int(data["frame"]), data["part"]))
+            elif parsed.path == "/api/binding-direction":
+                rec = ed.set_binding_direction(data["direction"])
+                self._json({"ok": True, "record": rec,
+                            "state": _scene_payload(session)})
+            elif parsed.path == "/api/show-through-policy":
+                rec = ed.set_show_through_policy(data["policy"])
+                self._json({"ok": True, "record": rec,
+                            "state": _scene_payload(session)})
+            elif parsed.path == "/api/bake-cover":
+                rec = ed.bake_cover_ghosts()
+                self._json({"ok": True, "record": rec,
+                            "state": _scene_payload(session)})
+            elif parsed.path == "/api/folded-mockup":
+                self._json({"ok": True, "check": ed.folded_mockup_check()})
+            elif parsed.path == "/api/recheck":
+                self._json({"ok": True, "check":
+                            ed.recheck_page_show_through()})
+            elif parsed.path == "/api/match-pose":
+                self._json(ed.match_pose_to_frame(
+                    int(data["reference_frame"]), int(data["current_frame"]),
+                    float(data.get("tolerance", 2.0))))
+            elif parsed.path == "/api/revealed-gesture":
+                self._json(ed.revealed_gesture(data.get("policy")))
             else:
                 self._json({"error": "not found"}, 404)
+        except RecheckExhausted as exc:
+            self._json({"ok": False, "error": str(exc)}, 403)
         except (EditorError, CycleError, KeyError, ValueError) as exc:
             self._json({"ok": False, "error": str(exc)}, 409)
 

@@ -49,7 +49,171 @@
      "detail": "static depth 42.00"
     }
    ],
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"0\" data-source=\"geometry\" points=\"272.0,254.0 270.3,262.4 265.6,269.6 258.4,274.3 250.0,276.0 241.6,274.3 234.4,269.6 229.7,262.4 228.0,254.0 229.7,245.6 234.4,238.4 241.6,233.7 250.0,232.0 258.4,233.7 265.6,238.4 270.3,245.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"1\" data-source=\"geometry\" points=\"262.0,238.0 260.4,244.0 256.0,248.4 250.0,250.0 244.0,248.4 239.6,244.0 238.0,238.0 239.6,232.0 244.0,227.6 250.0,226.0 256.0,227.6 260.4,232.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"torso\" data-rank=\"2\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"227.4,142.5 247.4,202.5 262.6,197.5 242.6,137.5\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"247.0,199.4 242.0,267.4 258.0,268.6 263.0,200.6\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"3\" data-source=\"geometry\" points=\"261.0,268.0 259.9,272.8 256.9,276.6 252.4,278.7 247.6,278.7 243.1,276.6 240.1,272.8 239.0,268.0 240.1,263.2 243.1,259.4 247.6,257.3 252.4,257.3 256.9,259.4 259.9,263.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"157.4,137.5 137.4,197.5 152.6,202.5 172.6,142.5\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"137.0,200.6 142.0,268.6 158.0,267.4 153.0,199.4\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"4\" data-source=\"geometry\" points=\"161.0,268.0 159.9,272.8 156.9,276.6 152.4,278.7 147.6,278.7 143.1,276.6 140.1,272.8 139.0,268.0 140.1,263.2 143.1,259.4 147.6,257.3 152.4,257.3 156.9,259.4 159.9,263.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"164.0,265.0 166.4,270.8 172.6,271.2 167.8,275.2 169.3,281.3 164.0,278.0 158.7,281.3 160.2,275.2 155.4,271.2 161.6,270.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
+   "ghosts": [
+    {
+     "mark_id": "fold_l2",
+     "leaf_index": 2,
+     "source_leaf": 3,
+     "source_frame": null,
+     "kind": "fold_line",
+     "part_id": null,
+     "points": [
+      [
+       200.0,
+       20
+      ],
+      [
+       200.0,
+       380
+      ]
+     ],
+     "rank": -105.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u6298\u9875\u7ebf\u900f\u5f71"
+    },
+    {
+     "mark_id": "hand_l2_left_arm",
+     "leaf_index": 2,
+     "source_leaf": 3,
+     "source_frame": 1,
+     "kind": "handprint",
+     "part_id": "left_arm",
+     "points": [
+      [
+       181.0,
+       218.0
+      ],
+      [
+       182.47372055837118,
+       223.5
+      ],
+      [
+       186.5,
+       227.52627944162882
+      ],
+      [
+       192.0,
+       229.0
+      ],
+      [
+       197.5,
+       227.52627944162882
+      ],
+      [
+       201.52627944162882,
+       223.5
+      ],
+      [
+       203.0,
+       218.0
+      ],
+      [
+       201.52627944162882,
+       212.5
+      ],
+      [
+       197.5,
+       208.47372055837118
+      ],
+      [
+       192.0,
+       207.0
+      ],
+      [
+       186.5,
+       208.47372055837118
+      ],
+      [
+       182.47372055837118,
+       212.5
+      ],
+      [
+       215.0,
+       175
+      ],
+      [
+       192.0,
+       218
+      ]
+     ],
+     "rank": -106.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    },
+    {
+     "mark_id": "hand_l2_right_arm",
+     "leaf_index": 2,
+     "source_leaf": 3,
+     "source_frame": 1,
+     "kind": "handprint",
+     "part_id": "right_arm",
+     "points": [
+      [
+       197.0,
+       218.0
+      ],
+      [
+       198.47372055837118,
+       223.5
+      ],
+      [
+       202.5,
+       227.52627944162882
+      ],
+      [
+       208.0,
+       229.0
+      ],
+      [
+       213.5,
+       227.52627944162882
+      ],
+      [
+       217.52627944162882,
+       223.5
+      ],
+      [
+       219.0,
+       218.0
+      ],
+      [
+       217.52627944162882,
+       212.5
+      ],
+      [
+       213.5,
+       208.47372055837118
+      ],
+      [
+       208.0,
+       207.0
+      ],
+      [
+       202.5,
+       208.47372055837118
+      ],
+      [
+       198.47372055837118,
+       212.5
+      ],
+      [
+       185.0,
+       175
+      ],
+      [
+       208.0,
+       218
+      ]
+     ],
+     "rank": -107.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    }
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-ghost=\"fold_l2\" data-kind=\"fold_line\" data-baked=\"false\" data-rank=\"-105.0\" points=\"200.0,20.0 200.0,380.0\" fill=\"#9aa0a6\" fill-opacity=\"0.30\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l2_left_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-106.0\" points=\"181.0,218.0 182.5,223.5 186.5,227.5 192.0,229.0 197.5,227.5 201.5,223.5 203.0,218.0 201.5,212.5 197.5,208.5 192.0,207.0 186.5,208.5 182.5,212.5 215.0,175.0 192.0,218.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l2_right_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-107.0\" points=\"197.0,218.0 198.5,223.5 202.5,227.5 208.0,229.0 213.5,227.5 217.5,223.5 219.0,218.0 217.5,212.5 213.5,208.5 208.0,207.0 202.5,208.5 198.5,212.5 185.0,175.0 208.0,218.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"0\" data-source=\"geometry\" points=\"272.0,254.0 270.3,262.4 265.6,269.6 258.4,274.3 250.0,276.0 241.6,274.3 234.4,269.6 229.7,262.4 228.0,254.0 229.7,245.6 234.4,238.4 241.6,233.7 250.0,232.0 258.4,233.7 265.6,238.4 270.3,245.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"1\" data-source=\"geometry\" points=\"262.0,238.0 260.4,244.0 256.0,248.4 250.0,250.0 244.0,248.4 239.6,244.0 238.0,238.0 239.6,232.0 244.0,227.6 250.0,226.0 256.0,227.6 260.4,232.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"torso\" data-rank=\"2\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"227.4,142.5 247.4,202.5 262.6,197.5 242.6,137.5\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"247.0,199.4 242.0,267.4 258.0,268.6 263.0,200.6\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"3\" data-source=\"geometry\" points=\"261.0,268.0 259.9,272.8 256.9,276.6 252.4,278.7 247.6,278.7 243.1,276.6 240.1,272.8 239.0,268.0 240.1,263.2 243.1,259.4 247.6,257.3 252.4,257.3 256.9,259.4 259.9,263.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"157.4,137.5 137.4,197.5 152.6,202.5 172.6,142.5\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"137.0,200.6 142.0,268.6 158.0,267.4 153.0,199.4\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"4\" data-source=\"geometry\" points=\"161.0,268.0 159.9,272.8 156.9,276.6 152.4,278.7 147.6,278.7 143.1,276.6 140.1,272.8 139.0,268.0 140.1,263.2 143.1,259.4 147.6,257.3 152.4,257.3 156.9,259.4 159.9,263.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"164.0,265.0 166.4,270.8 172.6,271.2 167.8,275.2 169.3,281.3 164.0,278.0 158.7,281.3 160.2,275.2 155.4,271.2 161.6,270.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
   },
   {
    "frame": 1,
@@ -99,7 +263,171 @@
      "detail": "depth sample at crossing: left=29.91 (t=0.65), right=32.91 (u=0.65)"
     }
    ],
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"0\" data-source=\"geometry\" points=\"214.0,204.0 212.3,212.4 207.6,219.6 200.4,224.3 192.0,226.0 183.6,224.3 176.4,219.6 171.7,212.4 170.0,204.0 171.7,195.6 176.4,188.4 183.6,183.7 192.0,182.0 200.4,183.7 207.6,188.4 212.3,195.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"1\" data-source=\"geometry\" points=\"204.0,188.0 202.4,194.0 198.0,198.4 192.0,200.0 186.0,198.4 181.6,194.0 180.0,188.0 181.6,182.0 186.0,177.6 192.0,176.0 198.0,177.6 202.4,182.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"torso\" data-rank=\"2\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"158.1,144.0 178.1,179.0 191.9,171.0 171.9,136.0\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"177.9,178.8 200.9,221.8 215.1,214.2 192.1,171.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"3\" data-source=\"geometry\" points=\"219.0,218.0 217.9,222.8 214.9,226.6 210.4,228.7 205.6,228.7 201.1,226.6 198.1,222.8 197.0,218.0 198.1,213.2 201.1,209.4 205.6,207.3 210.4,207.3 214.9,209.4 217.9,213.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"228.1,136.0 208.1,171.0 221.9,179.0 241.9,144.0\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"207.9,171.2 184.9,214.2 199.1,221.8 222.1,178.8\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"4\" data-source=\"geometry\" points=\"203.0,218.0 201.9,222.8 198.9,226.6 194.4,228.7 189.6,228.7 185.1,226.6 182.1,222.8 181.0,218.0 182.1,213.2 185.1,209.4 189.6,207.3 194.4,207.3 198.9,209.4 201.9,213.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"222.0,215.0 224.4,220.8 230.6,221.2 225.8,225.2 227.3,231.3 222.0,228.0 216.7,231.3 218.2,225.2 213.4,221.2 219.6,220.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
+   "ghosts": [
+    {
+     "mark_id": "fold_l3",
+     "leaf_index": 3,
+     "source_leaf": 4,
+     "source_frame": null,
+     "kind": "fold_line",
+     "part_id": null,
+     "points": [
+      [
+       200.0,
+       20
+      ],
+      [
+       200.0,
+       380
+      ]
+     ],
+     "rank": -108.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u6298\u9875\u7ebf\u900f\u5f71"
+    },
+    {
+     "mark_id": "hand_l3_left_arm",
+     "leaf_index": 3,
+     "source_leaf": 4,
+     "source_frame": 2,
+     "kind": "handprint",
+     "part_id": "left_arm",
+     "points": [
+      [
+       181.0,
+       218.0
+      ],
+      [
+       182.47372055837118,
+       223.5
+      ],
+      [
+       186.5,
+       227.52627944162882
+      ],
+      [
+       192.0,
+       229.0
+      ],
+      [
+       197.5,
+       227.52627944162882
+      ],
+      [
+       201.52627944162882,
+       223.5
+      ],
+      [
+       203.0,
+       218.0
+      ],
+      [
+       201.52627944162882,
+       212.5
+      ],
+      [
+       197.5,
+       208.47372055837118
+      ],
+      [
+       192.0,
+       207.0
+      ],
+      [
+       186.5,
+       208.47372055837118
+      ],
+      [
+       182.47372055837118,
+       212.5
+      ],
+      [
+       215.0,
+       175
+      ],
+      [
+       192.0,
+       218
+      ]
+     ],
+     "rank": -109.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    },
+    {
+     "mark_id": "hand_l3_right_arm",
+     "leaf_index": 3,
+     "source_leaf": 4,
+     "source_frame": 2,
+     "kind": "handprint",
+     "part_id": "right_arm",
+     "points": [
+      [
+       197.0,
+       218.0
+      ],
+      [
+       198.47372055837118,
+       223.5
+      ],
+      [
+       202.5,
+       227.52627944162882
+      ],
+      [
+       208.0,
+       229.0
+      ],
+      [
+       213.5,
+       227.52627944162882
+      ],
+      [
+       217.52627944162882,
+       223.5
+      ],
+      [
+       219.0,
+       218.0
+      ],
+      [
+       217.52627944162882,
+       212.5
+      ],
+      [
+       213.5,
+       208.47372055837118
+      ],
+      [
+       208.0,
+       207.0
+      ],
+      [
+       202.5,
+       208.47372055837118
+      ],
+      [
+       198.47372055837118,
+       212.5
+      ],
+      [
+       185.0,
+       175
+      ],
+      [
+       208.0,
+       218
+      ]
+     ],
+     "rank": -110.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    }
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-ghost=\"fold_l3\" data-kind=\"fold_line\" data-baked=\"false\" data-rank=\"-108.0\" points=\"200.0,20.0 200.0,380.0\" fill=\"#9aa0a6\" fill-opacity=\"0.30\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l3_left_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-109.0\" points=\"181.0,218.0 182.5,223.5 186.5,227.5 192.0,229.0 197.5,227.5 201.5,223.5 203.0,218.0 201.5,212.5 197.5,208.5 192.0,207.0 186.5,208.5 182.5,212.5 215.0,175.0 192.0,218.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l3_right_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-110.0\" points=\"197.0,218.0 198.5,223.5 202.5,227.5 208.0,229.0 213.5,227.5 217.5,223.5 219.0,218.0 217.5,212.5 213.5,208.5 208.0,207.0 202.5,208.5 198.5,212.5 185.0,175.0 208.0,218.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"0\" data-source=\"geometry\" points=\"214.0,204.0 212.3,212.4 207.6,219.6 200.4,224.3 192.0,226.0 183.6,224.3 176.4,219.6 171.7,212.4 170.0,204.0 171.7,195.6 176.4,188.4 183.6,183.7 192.0,182.0 200.4,183.7 207.6,188.4 212.3,195.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"1\" data-source=\"geometry\" points=\"204.0,188.0 202.4,194.0 198.0,198.4 192.0,200.0 186.0,198.4 181.6,194.0 180.0,188.0 181.6,182.0 186.0,177.6 192.0,176.0 198.0,177.6 202.4,182.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"torso\" data-rank=\"2\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"158.1,144.0 178.1,179.0 191.9,171.0 171.9,136.0\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"177.9,178.8 200.9,221.8 215.1,214.2 192.1,171.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"3\" data-source=\"geometry\" points=\"219.0,218.0 217.9,222.8 214.9,226.6 210.4,228.7 205.6,228.7 201.1,226.6 198.1,222.8 197.0,218.0 198.1,213.2 201.1,209.4 205.6,207.3 210.4,207.3 214.9,209.4 217.9,213.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"228.1,136.0 208.1,171.0 221.9,179.0 241.9,144.0\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"207.9,171.2 184.9,214.2 199.1,221.8 222.1,178.8\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"4\" data-source=\"geometry\" points=\"203.0,218.0 201.9,222.8 198.9,226.6 194.4,228.7 189.6,228.7 185.1,226.6 182.1,222.8 181.0,218.0 182.1,213.2 185.1,209.4 189.6,207.3 194.4,207.3 198.9,209.4 201.9,213.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"222.0,215.0 224.4,220.8 230.6,221.2 225.8,225.2 227.3,231.3 222.0,228.0 216.7,231.3 218.2,225.2 213.4,221.2 219.6,220.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
   },
   {
    "frame": 2,
@@ -149,7 +477,171 @@
      "detail": "depth sample at crossing: left=29.91 (t=0.65), right=32.91 (u=0.65)"
     }
    ],
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"0\" data-source=\"geometry\" points=\"214.0,204.0 212.3,212.4 207.6,219.6 200.4,224.3 192.0,226.0 183.6,224.3 176.4,219.6 171.7,212.4 170.0,204.0 171.7,195.6 176.4,188.4 183.6,183.7 192.0,182.0 200.4,183.7 207.6,188.4 212.3,195.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"1\" data-source=\"geometry\" points=\"204.0,188.0 202.4,194.0 198.0,198.4 192.0,200.0 186.0,198.4 181.6,194.0 180.0,188.0 181.6,182.0 186.0,177.6 192.0,176.0 198.0,177.6 202.4,182.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"torso\" data-rank=\"2\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"158.1,144.0 178.1,179.0 191.9,171.0 171.9,136.0\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"177.9,178.8 200.9,221.8 215.1,214.2 192.1,171.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"3\" data-source=\"geometry\" points=\"219.0,218.0 217.9,222.8 214.9,226.6 210.4,228.7 205.6,228.7 201.1,226.6 198.1,222.8 197.0,218.0 198.1,213.2 201.1,209.4 205.6,207.3 210.4,207.3 214.9,209.4 217.9,213.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"228.1,136.0 208.1,171.0 221.9,179.0 241.9,144.0\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"207.9,171.2 184.9,214.2 199.1,221.8 222.1,178.8\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"4\" data-source=\"geometry\" points=\"203.0,218.0 201.9,222.8 198.9,226.6 194.4,228.7 189.6,228.7 185.1,226.6 182.1,222.8 181.0,218.0 182.1,213.2 185.1,209.4 189.6,207.3 194.4,207.3 198.9,209.4 201.9,213.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"222.0,215.0 224.4,220.8 230.6,221.2 225.8,225.2 227.3,231.3 222.0,228.0 216.7,231.3 218.2,225.2 213.4,221.2 219.6,220.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
+   "ghosts": [
+    {
+     "mark_id": "fold_l4",
+     "leaf_index": 4,
+     "source_leaf": 5,
+     "source_frame": null,
+     "kind": "fold_line",
+     "part_id": null,
+     "points": [
+      [
+       200.0,
+       20
+      ],
+      [
+       200.0,
+       380
+      ]
+     ],
+     "rank": -111.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u6298\u9875\u7ebf\u900f\u5f71"
+    },
+    {
+     "mark_id": "hand_l4_left_arm",
+     "leaf_index": 4,
+     "source_leaf": 5,
+     "source_frame": 3,
+     "kind": "handprint",
+     "part_id": "left_arm",
+     "points": [
+      [
+       181.0,
+       218.0
+      ],
+      [
+       182.47372055837118,
+       223.5
+      ],
+      [
+       186.5,
+       227.52627944162882
+      ],
+      [
+       192.0,
+       229.0
+      ],
+      [
+       197.5,
+       227.52627944162882
+      ],
+      [
+       201.52627944162882,
+       223.5
+      ],
+      [
+       203.0,
+       218.0
+      ],
+      [
+       201.52627944162882,
+       212.5
+      ],
+      [
+       197.5,
+       208.47372055837118
+      ],
+      [
+       192.0,
+       207.0
+      ],
+      [
+       186.5,
+       208.47372055837118
+      ],
+      [
+       182.47372055837118,
+       212.5
+      ],
+      [
+       215.0,
+       175
+      ],
+      [
+       192.0,
+       218
+      ]
+     ],
+     "rank": -112.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    },
+    {
+     "mark_id": "hand_l4_right_arm",
+     "leaf_index": 4,
+     "source_leaf": 5,
+     "source_frame": 3,
+     "kind": "handprint",
+     "part_id": "right_arm",
+     "points": [
+      [
+       197.0,
+       218.0
+      ],
+      [
+       198.47372055837118,
+       223.5
+      ],
+      [
+       202.5,
+       227.52627944162882
+      ],
+      [
+       208.0,
+       229.0
+      ],
+      [
+       213.5,
+       227.52627944162882
+      ],
+      [
+       217.52627944162882,
+       223.5
+      ],
+      [
+       219.0,
+       218.0
+      ],
+      [
+       217.52627944162882,
+       212.5
+      ],
+      [
+       213.5,
+       208.47372055837118
+      ],
+      [
+       208.0,
+       207.0
+      ],
+      [
+       202.5,
+       208.47372055837118
+      ],
+      [
+       198.47372055837118,
+       212.5
+      ],
+      [
+       185.0,
+       175
+      ],
+      [
+       208.0,
+       218
+      ]
+     ],
+     "rank": -113.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    }
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-ghost=\"fold_l4\" data-kind=\"fold_line\" data-baked=\"false\" data-rank=\"-111.0\" points=\"200.0,20.0 200.0,380.0\" fill=\"#9aa0a6\" fill-opacity=\"0.30\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l4_left_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-112.0\" points=\"181.0,218.0 182.5,223.5 186.5,227.5 192.0,229.0 197.5,227.5 201.5,223.5 203.0,218.0 201.5,212.5 197.5,208.5 192.0,207.0 186.5,208.5 182.5,212.5 215.0,175.0 192.0,218.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l4_right_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-113.0\" points=\"197.0,218.0 198.5,223.5 202.5,227.5 208.0,229.0 213.5,227.5 217.5,223.5 219.0,218.0 217.5,212.5 213.5,208.5 208.0,207.0 202.5,208.5 198.5,212.5 185.0,175.0 208.0,218.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"0\" data-source=\"geometry\" points=\"214.0,204.0 212.3,212.4 207.6,219.6 200.4,224.3 192.0,226.0 183.6,224.3 176.4,219.6 171.7,212.4 170.0,204.0 171.7,195.6 176.4,188.4 183.6,183.7 192.0,182.0 200.4,183.7 207.6,188.4 212.3,195.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"1\" data-source=\"geometry\" points=\"204.0,188.0 202.4,194.0 198.0,198.4 192.0,200.0 186.0,198.4 181.6,194.0 180.0,188.0 181.6,182.0 186.0,177.6 192.0,176.0 198.0,177.6 202.4,182.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"torso\" data-rank=\"2\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"158.1,144.0 178.1,179.0 191.9,171.0 171.9,136.0\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"177.9,178.8 200.9,221.8 215.1,214.2 192.1,171.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"3\" data-source=\"geometry\" points=\"219.0,218.0 217.9,222.8 214.9,226.6 210.4,228.7 205.6,228.7 201.1,226.6 198.1,222.8 197.0,218.0 198.1,213.2 201.1,209.4 205.6,207.3 210.4,207.3 214.9,209.4 217.9,213.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"228.1,136.0 208.1,171.0 221.9,179.0 241.9,144.0\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"207.9,171.2 184.9,214.2 199.1,221.8 222.1,178.8\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"4\" data-source=\"geometry\" points=\"203.0,218.0 201.9,222.8 198.9,226.6 194.4,228.7 189.6,228.7 185.1,226.6 182.1,222.8 181.0,218.0 182.1,213.2 185.1,209.4 189.6,207.3 194.4,207.3 198.9,209.4 201.9,213.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"222.0,215.0 224.4,220.8 230.6,221.2 225.8,225.2 227.3,231.3 222.0,228.0 216.7,231.3 218.2,225.2 213.4,221.2 219.6,220.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
   },
   {
    "frame": 3,
@@ -199,7 +691,171 @@
      "detail": "depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)"
     }
    ],
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"0\" data-source=\"geometry\" points=\"214.0,204.0 212.3,212.4 207.6,219.6 200.4,224.3 192.0,226.0 183.6,224.3 176.4,219.6 171.7,212.4 170.0,204.0 171.7,195.6 176.4,188.4 183.6,183.7 192.0,182.0 200.4,183.7 207.6,188.4 212.3,195.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"1\" data-source=\"geometry\" points=\"204.0,188.0 202.4,194.0 198.0,198.4 192.0,200.0 186.0,198.4 181.6,194.0 180.0,188.0 181.6,182.0 186.0,177.6 192.0,176.0 198.0,177.6 202.4,182.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"torso\" data-rank=\"2\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"228.1,136.0 208.1,171.0 221.9,179.0 241.9,144.0\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"207.9,171.2 184.9,214.2 199.1,221.8 222.1,178.8\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"3\" data-source=\"geometry\" points=\"203.0,218.0 201.9,222.8 198.9,226.6 194.4,228.7 189.6,228.7 185.1,226.6 182.1,222.8 181.0,218.0 182.1,213.2 185.1,209.4 189.6,207.3 194.4,207.3 198.9,209.4 201.9,213.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"158.1,144.0 178.1,179.0 191.9,171.0 171.9,136.0\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"177.9,178.8 200.9,221.8 215.1,214.2 192.1,171.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"4\" data-source=\"geometry\" points=\"219.0,218.0 217.9,222.8 214.9,226.6 210.4,228.7 205.6,228.7 201.1,226.6 198.1,222.8 197.0,218.0 198.1,213.2 201.1,209.4 205.6,207.3 210.4,207.3 214.9,209.4 217.9,213.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"222.0,215.0 224.4,220.8 230.6,221.2 225.8,225.2 227.3,231.3 222.0,228.0 216.7,231.3 218.2,225.2 213.4,221.2 219.6,220.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
+   "ghosts": [
+    {
+     "mark_id": "fold_l5",
+     "leaf_index": 5,
+     "source_leaf": 6,
+     "source_frame": null,
+     "kind": "fold_line",
+     "part_id": null,
+     "points": [
+      [
+       200.0,
+       20
+      ],
+      [
+       200.0,
+       380
+      ]
+     ],
+     "rank": -114.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u6298\u9875\u7ebf\u900f\u5f71"
+    },
+    {
+     "mark_id": "hand_l5_left_arm",
+     "leaf_index": 5,
+     "source_leaf": 6,
+     "source_frame": 4,
+     "kind": "handprint",
+     "part_id": "left_arm",
+     "points": [
+      [
+       181.0,
+       218.0
+      ],
+      [
+       182.47372055837118,
+       223.5
+      ],
+      [
+       186.5,
+       227.52627944162882
+      ],
+      [
+       192.0,
+       229.0
+      ],
+      [
+       197.5,
+       227.52627944162882
+      ],
+      [
+       201.52627944162882,
+       223.5
+      ],
+      [
+       203.0,
+       218.0
+      ],
+      [
+       201.52627944162882,
+       212.5
+      ],
+      [
+       197.5,
+       208.47372055837118
+      ],
+      [
+       192.0,
+       207.0
+      ],
+      [
+       186.5,
+       208.47372055837118
+      ],
+      [
+       182.47372055837118,
+       212.5
+      ],
+      [
+       215.0,
+       175
+      ],
+      [
+       192.0,
+       218
+      ]
+     ],
+     "rank": -115.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    },
+    {
+     "mark_id": "hand_l5_right_arm",
+     "leaf_index": 5,
+     "source_leaf": 6,
+     "source_frame": 4,
+     "kind": "handprint",
+     "part_id": "right_arm",
+     "points": [
+      [
+       197.0,
+       218.0
+      ],
+      [
+       198.47372055837118,
+       223.5
+      ],
+      [
+       202.5,
+       227.52627944162882
+      ],
+      [
+       208.0,
+       229.0
+      ],
+      [
+       213.5,
+       227.52627944162882
+      ],
+      [
+       217.52627944162882,
+       223.5
+      ],
+      [
+       219.0,
+       218.0
+      ],
+      [
+       217.52627944162882,
+       212.5
+      ],
+      [
+       213.5,
+       208.47372055837118
+      ],
+      [
+       208.0,
+       207.0
+      ],
+      [
+       202.5,
+       208.47372055837118
+      ],
+      [
+       198.47372055837118,
+       212.5
+      ],
+      [
+       185.0,
+       175
+      ],
+      [
+       208.0,
+       218
+      ]
+     ],
+     "rank": -116.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    }
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-ghost=\"fold_l5\" data-kind=\"fold_line\" data-baked=\"false\" data-rank=\"-114.0\" points=\"200.0,20.0 200.0,380.0\" fill=\"#9aa0a6\" fill-opacity=\"0.30\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l5_left_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-115.0\" points=\"181.0,218.0 182.5,223.5 186.5,227.5 192.0,229.0 197.5,227.5 201.5,223.5 203.0,218.0 201.5,212.5 197.5,208.5 192.0,207.0 186.5,208.5 182.5,212.5 215.0,175.0 192.0,218.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l5_right_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-116.0\" points=\"197.0,218.0 198.5,223.5 202.5,227.5 208.0,229.0 213.5,227.5 217.5,223.5 219.0,218.0 217.5,212.5 213.5,208.5 208.0,207.0 202.5,208.5 198.5,212.5 185.0,175.0 208.0,218.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"0\" data-source=\"geometry\" points=\"214.0,204.0 212.3,212.4 207.6,219.6 200.4,224.3 192.0,226.0 183.6,224.3 176.4,219.6 171.7,212.4 170.0,204.0 171.7,195.6 176.4,188.4 183.6,183.7 192.0,182.0 200.4,183.7 207.6,188.4 212.3,195.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"1\" data-source=\"geometry\" points=\"204.0,188.0 202.4,194.0 198.0,198.4 192.0,200.0 186.0,198.4 181.6,194.0 180.0,188.0 181.6,182.0 186.0,177.6 192.0,176.0 198.0,177.6 202.4,182.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"torso\" data-rank=\"2\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"228.1,136.0 208.1,171.0 221.9,179.0 241.9,144.0\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"3\" data-source=\"geometry\" points=\"207.9,171.2 184.9,214.2 199.1,221.8 222.1,178.8\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"3\" data-source=\"geometry\" points=\"203.0,218.0 201.9,222.8 198.9,226.6 194.4,228.7 189.6,228.7 185.1,226.6 182.1,222.8 181.0,218.0 182.1,213.2 185.1,209.4 189.6,207.3 194.4,207.3 198.9,209.4 201.9,213.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"158.1,144.0 178.1,179.0 191.9,171.0 171.9,136.0\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"4\" data-source=\"geometry\" points=\"177.9,178.8 200.9,221.8 215.1,214.2 192.1,171.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"4\" data-source=\"geometry\" points=\"219.0,218.0 217.9,222.8 214.9,226.6 210.4,228.7 205.6,228.7 201.1,226.6 198.1,222.8 197.0,218.0 198.1,213.2 201.1,209.4 205.6,207.3 210.4,207.3 214.9,209.4 217.9,213.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"222.0,215.0 224.4,220.8 230.6,221.2 225.8,225.2 227.3,231.3 222.0,228.0 216.7,231.3 218.2,225.2 213.4,221.2 219.6,220.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
   },
   {
    "frame": 4,
@@ -249,7 +905,171 @@
      "detail": "depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)"
     }
    ],
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-part=\"torso\" data-rank=\"0\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"228.1,136.0 208.1,171.0 221.9,179.0 241.9,144.0\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"207.9,171.2 184.9,214.2 199.1,221.8 222.1,178.8\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"1\" data-source=\"geometry\" points=\"203.0,218.0 201.9,222.8 198.9,226.6 194.4,228.7 189.6,228.7 185.1,226.6 182.1,222.8 181.0,218.0 182.1,213.2 185.1,209.4 189.6,207.3 194.4,207.3 198.9,209.4 201.9,213.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"158.1,144.0 178.1,179.0 191.9,171.0 171.9,136.0\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"177.9,178.8 200.9,221.8 215.1,214.2 192.1,171.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"2\" data-source=\"geometry\" points=\"219.0,218.0 217.9,222.8 214.9,226.6 210.4,228.7 205.6,228.7 201.1,226.6 198.1,222.8 197.0,218.0 198.1,213.2 201.1,209.4 205.6,207.3 210.4,207.3 214.9,209.4 217.9,213.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"3\" data-source=\"geometry\" points=\"230.0,204.0 228.3,212.4 223.6,219.6 216.4,224.3 208.0,226.0 199.6,224.3 192.4,219.6 187.7,212.4 186.0,204.0 187.7,195.6 192.4,188.4 199.6,183.7 208.0,182.0 216.4,183.7 223.6,188.4 228.3,195.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"4\" data-source=\"geometry\" points=\"220.0,188.0 218.4,194.0 214.0,198.4 208.0,200.0 202.0,198.4 197.6,194.0 196.0,188.0 197.6,182.0 202.0,177.6 208.0,176.0 214.0,177.6 218.4,182.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"222.0,215.0 224.4,220.8 230.6,221.2 225.8,225.2 227.3,231.3 222.0,228.0 216.7,231.3 218.2,225.2 213.4,221.2 219.6,220.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
+   "ghosts": [
+    {
+     "mark_id": "fold_l6",
+     "leaf_index": 6,
+     "source_leaf": 7,
+     "source_frame": null,
+     "kind": "fold_line",
+     "part_id": null,
+     "points": [
+      [
+       200.0,
+       20
+      ],
+      [
+       200.0,
+       380
+      ]
+     ],
+     "rank": -117.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u6298\u9875\u7ebf\u900f\u5f71"
+    },
+    {
+     "mark_id": "hand_l6_left_arm",
+     "leaf_index": 6,
+     "source_leaf": 7,
+     "source_frame": 5,
+     "kind": "handprint",
+     "part_id": "left_arm",
+     "points": [
+      [
+       181.0,
+       218.0
+      ],
+      [
+       182.47372055837118,
+       223.5
+      ],
+      [
+       186.5,
+       227.52627944162882
+      ],
+      [
+       192.0,
+       229.0
+      ],
+      [
+       197.5,
+       227.52627944162882
+      ],
+      [
+       201.52627944162882,
+       223.5
+      ],
+      [
+       203.0,
+       218.0
+      ],
+      [
+       201.52627944162882,
+       212.5
+      ],
+      [
+       197.5,
+       208.47372055837118
+      ],
+      [
+       192.0,
+       207.0
+      ],
+      [
+       186.5,
+       208.47372055837118
+      ],
+      [
+       182.47372055837118,
+       212.5
+      ],
+      [
+       215.0,
+       175
+      ],
+      [
+       192.0,
+       218
+      ]
+     ],
+     "rank": -118.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    },
+    {
+     "mark_id": "hand_l6_right_arm",
+     "leaf_index": 6,
+     "source_leaf": 7,
+     "source_frame": 5,
+     "kind": "handprint",
+     "part_id": "right_arm",
+     "points": [
+      [
+       197.0,
+       218.0
+      ],
+      [
+       198.47372055837118,
+       223.5
+      ],
+      [
+       202.5,
+       227.52627944162882
+      ],
+      [
+       208.0,
+       229.0
+      ],
+      [
+       213.5,
+       227.52627944162882
+      ],
+      [
+       217.52627944162882,
+       223.5
+      ],
+      [
+       219.0,
+       218.0
+      ],
+      [
+       217.52627944162882,
+       212.5
+      ],
+      [
+       213.5,
+       208.47372055837118
+      ],
+      [
+       208.0,
+       207.0
+      ],
+      [
+       202.5,
+       208.47372055837118
+      ],
+      [
+       198.47372055837118,
+       212.5
+      ],
+      [
+       185.0,
+       175
+      ],
+      [
+       208.0,
+       218
+      ]
+     ],
+     "rank": -119.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    }
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-ghost=\"fold_l6\" data-kind=\"fold_line\" data-baked=\"false\" data-rank=\"-117.0\" points=\"200.0,20.0 200.0,380.0\" fill=\"#9aa0a6\" fill-opacity=\"0.30\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l6_left_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-118.0\" points=\"181.0,218.0 182.5,223.5 186.5,227.5 192.0,229.0 197.5,227.5 201.5,223.5 203.0,218.0 201.5,212.5 197.5,208.5 192.0,207.0 186.5,208.5 182.5,212.5 215.0,175.0 192.0,218.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l6_right_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-119.0\" points=\"197.0,218.0 198.5,223.5 202.5,227.5 208.0,229.0 213.5,227.5 217.5,223.5 219.0,218.0 217.5,212.5 213.5,208.5 208.0,207.0 202.5,208.5 198.5,212.5 185.0,175.0 208.0,218.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-part=\"torso\" data-rank=\"0\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"228.1,136.0 208.1,171.0 221.9,179.0 241.9,144.0\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"207.9,171.2 184.9,214.2 199.1,221.8 222.1,178.8\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"1\" data-source=\"geometry\" points=\"203.0,218.0 201.9,222.8 198.9,226.6 194.4,228.7 189.6,228.7 185.1,226.6 182.1,222.8 181.0,218.0 182.1,213.2 185.1,209.4 189.6,207.3 194.4,207.3 198.9,209.4 201.9,213.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"158.1,144.0 178.1,179.0 191.9,171.0 171.9,136.0\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"177.9,178.8 200.9,221.8 215.1,214.2 192.1,171.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"2\" data-source=\"geometry\" points=\"219.0,218.0 217.9,222.8 214.9,226.6 210.4,228.7 205.6,228.7 201.1,226.6 198.1,222.8 197.0,218.0 198.1,213.2 201.1,209.4 205.6,207.3 210.4,207.3 214.9,209.4 217.9,213.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"3\" data-source=\"geometry\" points=\"230.0,204.0 228.3,212.4 223.6,219.6 216.4,224.3 208.0,226.0 199.6,224.3 192.4,219.6 187.7,212.4 186.0,204.0 187.7,195.6 192.4,188.4 199.6,183.7 208.0,182.0 216.4,183.7 223.6,188.4 228.3,195.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"4\" data-source=\"geometry\" points=\"220.0,188.0 218.4,194.0 214.0,198.4 208.0,200.0 202.0,198.4 197.6,194.0 196.0,188.0 197.6,182.0 202.0,177.6 208.0,176.0 214.0,177.6 218.4,182.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"222.0,215.0 224.4,220.8 230.6,221.2 225.8,225.2 227.3,231.3 222.0,228.0 216.7,231.3 218.2,225.2 213.4,221.2 219.6,220.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
   },
   {
    "frame": 5,
@@ -299,7 +1119,171 @@
      "detail": "depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)"
     }
    ],
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-part=\"torso\" data-rank=\"0\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"228.1,136.0 208.1,171.0 221.9,179.0 241.9,144.0\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"207.9,171.2 184.9,214.2 199.1,221.8 222.1,178.8\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"1\" data-source=\"geometry\" points=\"203.0,218.0 201.9,222.8 198.9,226.6 194.4,228.7 189.6,228.7 185.1,226.6 182.1,222.8 181.0,218.0 182.1,213.2 185.1,209.4 189.6,207.3 194.4,207.3 198.9,209.4 201.9,213.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"158.1,144.0 178.1,179.0 191.9,171.0 171.9,136.0\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"177.9,178.8 200.9,221.8 215.1,214.2 192.1,171.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"2\" data-source=\"geometry\" points=\"219.0,218.0 217.9,222.8 214.9,226.6 210.4,228.7 205.6,228.7 201.1,226.6 198.1,222.8 197.0,218.0 198.1,213.2 201.1,209.4 205.6,207.3 210.4,207.3 214.9,209.4 217.9,213.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"3\" data-source=\"geometry\" points=\"230.0,204.0 228.3,212.4 223.6,219.6 216.4,224.3 208.0,226.0 199.6,224.3 192.4,219.6 187.7,212.4 186.0,204.0 187.7,195.6 192.4,188.4 199.6,183.7 208.0,182.0 216.4,183.7 223.6,188.4 228.3,195.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"4\" data-source=\"geometry\" points=\"220.0,188.0 218.4,194.0 214.0,198.4 208.0,200.0 202.0,198.4 197.6,194.0 196.0,188.0 197.6,182.0 202.0,177.6 208.0,176.0 214.0,177.6 218.4,182.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"222.0,215.0 224.4,220.8 230.6,221.2 225.8,225.2 227.3,231.3 222.0,228.0 216.7,231.3 218.2,225.2 213.4,221.2 219.6,220.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
+   "ghosts": [
+    {
+     "mark_id": "fold_l7",
+     "leaf_index": 7,
+     "source_leaf": 8,
+     "source_frame": null,
+     "kind": "fold_line",
+     "part_id": null,
+     "points": [
+      [
+       200.0,
+       20
+      ],
+      [
+       200.0,
+       380
+      ]
+     ],
+     "rank": -120.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u6298\u9875\u7ebf\u900f\u5f71"
+    },
+    {
+     "mark_id": "hand_l7_left_arm",
+     "leaf_index": 7,
+     "source_leaf": 8,
+     "source_frame": 6,
+     "kind": "handprint",
+     "part_id": "left_arm",
+     "points": [
+      [
+       181.0,
+       218.0
+      ],
+      [
+       182.47372055837118,
+       223.5
+      ],
+      [
+       186.5,
+       227.52627944162882
+      ],
+      [
+       192.0,
+       229.0
+      ],
+      [
+       197.5,
+       227.52627944162882
+      ],
+      [
+       201.52627944162882,
+       223.5
+      ],
+      [
+       203.0,
+       218.0
+      ],
+      [
+       201.52627944162882,
+       212.5
+      ],
+      [
+       197.5,
+       208.47372055837118
+      ],
+      [
+       192.0,
+       207.0
+      ],
+      [
+       186.5,
+       208.47372055837118
+      ],
+      [
+       182.47372055837118,
+       212.5
+      ],
+      [
+       215.0,
+       175
+      ],
+      [
+       192.0,
+       218
+      ]
+     ],
+     "rank": -121.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    },
+    {
+     "mark_id": "hand_l7_right_arm",
+     "leaf_index": 7,
+     "source_leaf": 8,
+     "source_frame": 6,
+     "kind": "handprint",
+     "part_id": "right_arm",
+     "points": [
+      [
+       197.0,
+       218.0
+      ],
+      [
+       198.47372055837118,
+       223.5
+      ],
+      [
+       202.5,
+       227.52627944162882
+      ],
+      [
+       208.0,
+       229.0
+      ],
+      [
+       213.5,
+       227.52627944162882
+      ],
+      [
+       217.52627944162882,
+       223.5
+      ],
+      [
+       219.0,
+       218.0
+      ],
+      [
+       217.52627944162882,
+       212.5
+      ],
+      [
+       213.5,
+       208.47372055837118
+      ],
+      [
+       208.0,
+       207.0
+      ],
+      [
+       202.5,
+       208.47372055837118
+      ],
+      [
+       198.47372055837118,
+       212.5
+      ],
+      [
+       185.0,
+       175
+      ],
+      [
+       208.0,
+       218
+      ]
+     ],
+     "rank": -122.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    }
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-ghost=\"fold_l7\" data-kind=\"fold_line\" data-baked=\"false\" data-rank=\"-120.0\" points=\"200.0,20.0 200.0,380.0\" fill=\"#9aa0a6\" fill-opacity=\"0.30\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l7_left_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-121.0\" points=\"181.0,218.0 182.5,223.5 186.5,227.5 192.0,229.0 197.5,227.5 201.5,223.5 203.0,218.0 201.5,212.5 197.5,208.5 192.0,207.0 186.5,208.5 182.5,212.5 215.0,175.0 192.0,218.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l7_right_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-122.0\" points=\"197.0,218.0 198.5,223.5 202.5,227.5 208.0,229.0 213.5,227.5 217.5,223.5 219.0,218.0 217.5,212.5 213.5,208.5 208.0,207.0 202.5,208.5 198.5,212.5 185.0,175.0 208.0,218.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-part=\"torso\" data-rank=\"0\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"228.1,136.0 208.1,171.0 221.9,179.0 241.9,144.0\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"207.9,171.2 184.9,214.2 199.1,221.8 222.1,178.8\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"1\" data-source=\"geometry\" points=\"203.0,218.0 201.9,222.8 198.9,226.6 194.4,228.7 189.6,228.7 185.1,226.6 182.1,222.8 181.0,218.0 182.1,213.2 185.1,209.4 189.6,207.3 194.4,207.3 198.9,209.4 201.9,213.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"158.1,144.0 178.1,179.0 191.9,171.0 171.9,136.0\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"177.9,178.8 200.9,221.8 215.1,214.2 192.1,171.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"2\" data-source=\"geometry\" points=\"219.0,218.0 217.9,222.8 214.9,226.6 210.4,228.7 205.6,228.7 201.1,226.6 198.1,222.8 197.0,218.0 198.1,213.2 201.1,209.4 205.6,207.3 210.4,207.3 214.9,209.4 217.9,213.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"3\" data-source=\"geometry\" points=\"230.0,204.0 228.3,212.4 223.6,219.6 216.4,224.3 208.0,226.0 199.6,224.3 192.4,219.6 187.7,212.4 186.0,204.0 187.7,195.6 192.4,188.4 199.6,183.7 208.0,182.0 216.4,183.7 223.6,188.4 228.3,195.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"4\" data-source=\"geometry\" points=\"220.0,188.0 218.4,194.0 214.0,198.4 208.0,200.0 202.0,198.4 197.6,194.0 196.0,188.0 197.6,182.0 202.0,177.6 208.0,176.0 214.0,177.6 218.4,182.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"222.0,215.0 224.4,220.8 230.6,221.2 225.8,225.2 227.3,231.3 222.0,228.0 216.7,231.3 218.2,225.2 213.4,221.2 219.6,220.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
   },
   {
    "frame": 6,
@@ -349,7 +1333,171 @@
      "detail": "depth sample at crossing: left=32.91 (t=0.65), right=29.91 (u=0.65)"
     }
    ],
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-part=\"torso\" data-rank=\"0\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"228.1,136.0 208.1,171.0 221.9,179.0 241.9,144.0\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"207.9,171.2 184.9,214.2 199.1,221.8 222.1,178.8\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"1\" data-source=\"geometry\" points=\"203.0,218.0 201.9,222.8 198.9,226.6 194.4,228.7 189.6,228.7 185.1,226.6 182.1,222.8 181.0,218.0 182.1,213.2 185.1,209.4 189.6,207.3 194.4,207.3 198.9,209.4 201.9,213.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"158.1,144.0 178.1,179.0 191.9,171.0 171.9,136.0\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"177.9,178.8 200.9,221.8 215.1,214.2 192.1,171.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"2\" data-source=\"geometry\" points=\"219.0,218.0 217.9,222.8 214.9,226.6 210.4,228.7 205.6,228.7 201.1,226.6 198.1,222.8 197.0,218.0 198.1,213.2 201.1,209.4 205.6,207.3 210.4,207.3 214.9,209.4 217.9,213.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"3\" data-source=\"geometry\" points=\"230.0,204.0 228.3,212.4 223.6,219.6 216.4,224.3 208.0,226.0 199.6,224.3 192.4,219.6 187.7,212.4 186.0,204.0 187.7,195.6 192.4,188.4 199.6,183.7 208.0,182.0 216.4,183.7 223.6,188.4 228.3,195.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"4\" data-source=\"geometry\" points=\"220.0,188.0 218.4,194.0 214.0,198.4 208.0,200.0 202.0,198.4 197.6,194.0 196.0,188.0 197.6,182.0 202.0,177.6 208.0,176.0 214.0,177.6 218.4,182.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"222.0,215.0 224.4,220.8 230.6,221.2 225.8,225.2 227.3,231.3 222.0,228.0 216.7,231.3 218.2,225.2 213.4,221.2 219.6,220.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
+   "ghosts": [
+    {
+     "mark_id": "fold_l8",
+     "leaf_index": 8,
+     "source_leaf": 9,
+     "source_frame": null,
+     "kind": "fold_line",
+     "part_id": null,
+     "points": [
+      [
+       200.0,
+       20
+      ],
+      [
+       200.0,
+       380
+      ]
+     ],
+     "rank": -123.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u6298\u9875\u7ebf\u900f\u5f71"
+    },
+    {
+     "mark_id": "hand_l8_left_arm",
+     "leaf_index": 8,
+     "source_leaf": 9,
+     "source_frame": 7,
+     "kind": "handprint",
+     "part_id": "left_arm",
+     "points": [
+      [
+       239.0,
+       268.0
+      ],
+      [
+       240.47372055837118,
+       273.5
+      ],
+      [
+       244.5,
+       277.52627944162884
+      ],
+      [
+       250.0,
+       279.0
+      ],
+      [
+       255.5,
+       277.52627944162884
+      ],
+      [
+       259.52627944162884,
+       273.5
+      ],
+      [
+       261.0,
+       268.0
+      ],
+      [
+       259.52627944162884,
+       262.5
+      ],
+      [
+       255.5,
+       258.47372055837116
+      ],
+      [
+       250.0,
+       257.0
+      ],
+      [
+       244.5,
+       258.47372055837116
+      ],
+      [
+       240.47372055837118,
+       262.5
+      ],
+      [
+       255.0,
+       200
+      ],
+      [
+       250.0,
+       268
+      ]
+     ],
+     "rank": -124.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    },
+    {
+     "mark_id": "hand_l8_right_arm",
+     "leaf_index": 8,
+     "source_leaf": 9,
+     "source_frame": 7,
+     "kind": "handprint",
+     "part_id": "right_arm",
+     "points": [
+      [
+       139.0,
+       268.0
+      ],
+      [
+       140.47372055837116,
+       273.5
+      ],
+      [
+       144.5,
+       277.52627944162884
+      ],
+      [
+       150.0,
+       279.0
+      ],
+      [
+       155.5,
+       277.52627944162884
+      ],
+      [
+       159.52627944162882,
+       273.5
+      ],
+      [
+       161.0,
+       268.0
+      ],
+      [
+       159.52627944162882,
+       262.5
+      ],
+      [
+       155.5,
+       258.47372055837116
+      ],
+      [
+       150.0,
+       257.0
+      ],
+      [
+       144.5,
+       258.47372055837116
+      ],
+      [
+       140.47372055837116,
+       262.5
+      ],
+      [
+       145.0,
+       200
+      ],
+      [
+       150.0,
+       268
+      ]
+     ],
+     "rank": -125.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    }
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-ghost=\"fold_l8\" data-kind=\"fold_line\" data-baked=\"false\" data-rank=\"-123.0\" points=\"200.0,20.0 200.0,380.0\" fill=\"#9aa0a6\" fill-opacity=\"0.30\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l8_left_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-124.0\" points=\"239.0,268.0 240.5,273.5 244.5,277.5 250.0,279.0 255.5,277.5 259.5,273.5 261.0,268.0 259.5,262.5 255.5,258.5 250.0,257.0 244.5,258.5 240.5,262.5 255.0,200.0 250.0,268.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l8_right_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-125.0\" points=\"139.0,268.0 140.5,273.5 144.5,277.5 150.0,279.0 155.5,277.5 159.5,273.5 161.0,268.0 159.5,262.5 155.5,258.5 150.0,257.0 144.5,258.5 140.5,262.5 145.0,200.0 150.0,268.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-part=\"torso\" data-rank=\"0\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"228.1,136.0 208.1,171.0 221.9,179.0 241.9,144.0\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"207.9,171.2 184.9,214.2 199.1,221.8 222.1,178.8\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"1\" data-source=\"geometry\" points=\"203.0,218.0 201.9,222.8 198.9,226.6 194.4,228.7 189.6,228.7 185.1,226.6 182.1,222.8 181.0,218.0 182.1,213.2 185.1,209.4 189.6,207.3 194.4,207.3 198.9,209.4 201.9,213.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"158.1,144.0 178.1,179.0 191.9,171.0 171.9,136.0\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"177.9,178.8 200.9,221.8 215.1,214.2 192.1,171.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"2\" data-source=\"geometry\" points=\"219.0,218.0 217.9,222.8 214.9,226.6 210.4,228.7 205.6,228.7 201.1,226.6 198.1,222.8 197.0,218.0 198.1,213.2 201.1,209.4 205.6,207.3 210.4,207.3 214.9,209.4 217.9,213.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"3\" data-source=\"geometry\" points=\"230.0,204.0 228.3,212.4 223.6,219.6 216.4,224.3 208.0,226.0 199.6,224.3 192.4,219.6 187.7,212.4 186.0,204.0 187.7,195.6 192.4,188.4 199.6,183.7 208.0,182.0 216.4,183.7 223.6,188.4 228.3,195.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"4\" data-source=\"geometry\" points=\"220.0,188.0 218.4,194.0 214.0,198.4 208.0,200.0 202.0,198.4 197.6,194.0 196.0,188.0 197.6,182.0 202.0,177.6 208.0,176.0 214.0,177.6 218.4,182.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"222.0,215.0 224.4,220.8 230.6,221.2 225.8,225.2 227.3,231.3 222.0,228.0 216.7,231.3 218.2,225.2 213.4,221.2 219.6,220.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
   },
   {
    "frame": 7,
@@ -399,7 +1547,201 @@
      "detail": "static depth 42.00"
     }
    ],
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-part=\"torso\" data-rank=\"0\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"227.4,142.5 247.4,202.5 262.6,197.5 242.6,137.5\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"247.0,199.4 242.0,267.4 258.0,268.6 263.0,200.6\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"1\" data-source=\"geometry\" points=\"261.0,268.0 259.9,272.8 256.9,276.6 252.4,278.7 247.6,278.7 243.1,276.6 240.1,272.8 239.0,268.0 240.1,263.2 243.1,259.4 247.6,257.3 252.4,257.3 256.9,259.4 259.9,263.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"157.4,137.5 137.4,197.5 152.6,202.5 172.6,142.5\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"137.0,200.6 142.0,268.6 158.0,267.4 153.0,199.4\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"2\" data-source=\"geometry\" points=\"161.0,268.0 159.9,272.8 156.9,276.6 152.4,278.7 147.6,278.7 143.1,276.6 140.1,272.8 139.0,268.0 140.1,263.2 143.1,259.4 147.6,257.3 152.4,257.3 156.9,259.4 159.9,263.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"3\" data-source=\"geometry\" points=\"172.0,254.0 170.3,262.4 165.6,269.6 158.4,274.3 150.0,276.0 141.6,274.3 134.4,269.6 129.7,262.4 128.0,254.0 129.7,245.6 134.4,238.4 141.6,233.7 150.0,232.0 158.4,233.7 165.6,238.4 170.3,245.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"4\" data-source=\"geometry\" points=\"162.0,238.0 160.4,244.0 156.0,248.4 150.0,250.0 144.0,248.4 139.6,244.0 138.0,238.0 139.6,232.0 144.0,227.6 150.0,226.0 156.0,227.6 160.4,232.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"264.0,265.0 266.4,270.8 272.6,271.2 267.8,275.2 269.3,281.3 264.0,278.0 258.7,281.3 260.2,275.2 255.4,271.2 261.6,270.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
+   "ghosts": [
+    {
+     "mark_id": "brush_l9",
+     "leaf_index": 9,
+     "source_leaf": 10,
+     "source_frame": null,
+     "kind": "inner_brush",
+     "part_id": null,
+     "points": [
+      [
+       290.0,
+       300
+      ],
+      [
+       240.0,
+       280
+      ],
+      [
+       190.0,
+       300
+      ],
+      [
+       140.0,
+       285
+      ]
+     ],
+     "rank": -126.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u5185\u5c01\u6de1\u5370\u539f\u7b14"
+    },
+    {
+     "mark_id": "fold_l9",
+     "leaf_index": 9,
+     "source_leaf": 10,
+     "source_frame": null,
+     "kind": "fold_line",
+     "part_id": null,
+     "points": [
+      [
+       200.0,
+       20
+      ],
+      [
+       200.0,
+       380
+      ]
+     ],
+     "rank": -127.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u6298\u9875\u7ebf\u900f\u5f71"
+    },
+    {
+     "mark_id": "hand_l9_left_arm",
+     "leaf_index": 9,
+     "source_leaf": 10,
+     "source_frame": 7,
+     "kind": "handprint",
+     "part_id": "left_arm",
+     "points": [
+      [
+       239.0,
+       268.0
+      ],
+      [
+       240.47372055837118,
+       273.5
+      ],
+      [
+       244.5,
+       277.52627944162884
+      ],
+      [
+       250.0,
+       279.0
+      ],
+      [
+       255.5,
+       277.52627944162884
+      ],
+      [
+       259.52627944162884,
+       273.5
+      ],
+      [
+       261.0,
+       268.0
+      ],
+      [
+       259.52627944162884,
+       262.5
+      ],
+      [
+       255.5,
+       258.47372055837116
+      ],
+      [
+       250.0,
+       257.0
+      ],
+      [
+       244.5,
+       258.47372055837116
+      ],
+      [
+       240.47372055837118,
+       262.5
+      ],
+      [
+       255.0,
+       200
+      ],
+      [
+       250.0,
+       268
+      ]
+     ],
+     "rank": -128.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    },
+    {
+     "mark_id": "hand_l9_right_arm",
+     "leaf_index": 9,
+     "source_leaf": 10,
+     "source_frame": 7,
+     "kind": "handprint",
+     "part_id": "right_arm",
+     "points": [
+      [
+       139.0,
+       268.0
+      ],
+      [
+       140.47372055837116,
+       273.5
+      ],
+      [
+       144.5,
+       277.52627944162884
+      ],
+      [
+       150.0,
+       279.0
+      ],
+      [
+       155.5,
+       277.52627944162884
+      ],
+      [
+       159.52627944162882,
+       273.5
+      ],
+      [
+       161.0,
+       268.0
+      ],
+      [
+       159.52627944162882,
+       262.5
+      ],
+      [
+       155.5,
+       258.47372055837116
+      ],
+      [
+       150.0,
+       257.0
+      ],
+      [
+       144.5,
+       258.47372055837116
+      ],
+      [
+       140.47372055837116,
+       262.5
+      ],
+      [
+       145.0,
+       200
+      ],
+      [
+       150.0,
+       268
+      ]
+     ],
+     "rank": -129.0,
+     "baked": false,
+     "solid": false,
+     "note": "\u9694\u9875\u624b\u5370\uff08\u9aa8\u67b6\u59ff\u6001\uff09"
+    }
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\">\n<rect width=\"400\" height=\"400\" fill=\"#fbf7f0\"/>\n<polygon data-ghost=\"brush_l9\" data-kind=\"inner_brush\" data-baked=\"false\" data-rank=\"-126.0\" points=\"290.0,300.0 240.0,280.0 190.0,300.0 140.0,285.0\" fill=\"#9aa0a6\" fill-opacity=\"0.30\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"fold_l9\" data-kind=\"fold_line\" data-baked=\"false\" data-rank=\"-127.0\" points=\"200.0,20.0 200.0,380.0\" fill=\"#9aa0a6\" fill-opacity=\"0.30\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l9_left_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-128.0\" points=\"239.0,268.0 240.5,273.5 244.5,277.5 250.0,279.0 255.5,277.5 259.5,273.5 261.0,268.0 259.5,262.5 255.5,258.5 250.0,257.0 244.5,258.5 240.5,262.5 255.0,200.0 250.0,268.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-ghost=\"hand_l9_right_arm\" data-kind=\"handprint\" data-baked=\"false\" data-rank=\"-129.0\" points=\"139.0,268.0 140.5,273.5 144.5,277.5 150.0,279.0 155.5,277.5 159.5,273.5 161.0,268.0 159.5,262.5 155.5,258.5 150.0,257.0 144.5,258.5 140.5,262.5 145.0,200.0 150.0,268.0\" fill=\"#7d5a48\" fill-opacity=\"0.22\" stroke=\"none\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n<polygon data-part=\"torso\" data-rank=\"0\" data-source=\"geometry\" points=\"160.0,130.0 240.0,130.0 252.0,250.0 226.0,285.0 174.0,285.0 148.0,250.0\" fill=\"#e8c39e\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"227.4,142.5 247.4,202.5 262.6,197.5 242.6,137.5\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm\" data-rank=\"1\" data-source=\"geometry\" points=\"247.0,199.4 242.0,267.4 258.0,268.6 263.0,200.6\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"right_arm_hand\" data-rank=\"1\" data-source=\"geometry\" points=\"261.0,268.0 259.9,272.8 256.9,276.6 252.4,278.7 247.6,278.7 243.1,276.6 240.1,272.8 239.0,268.0 240.1,263.2 243.1,259.4 247.6,257.3 252.4,257.3 256.9,259.4 259.9,263.2\" fill=\"#89c\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"157.4,137.5 137.4,197.5 152.6,202.5 172.6,142.5\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm\" data-rank=\"2\" data-source=\"geometry\" points=\"137.0,200.6 142.0,268.6 158.0,267.4 153.0,199.4\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"left_arm_hand\" data-rank=\"2\" data-source=\"geometry\" points=\"161.0,268.0 159.9,272.8 156.9,276.6 152.4,278.7 147.6,278.7 143.1,276.6 140.1,272.8 139.0,268.0 140.1,263.2 143.1,259.4 147.6,257.3 152.4,257.3 156.9,259.4 159.9,263.2\" fill=\"#c98\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_brim\" data-rank=\"3\" data-source=\"geometry\" points=\"172.0,254.0 170.3,262.4 165.6,269.6 158.4,274.3 150.0,276.0 141.6,274.3 134.4,269.6 129.7,262.4 128.0,254.0 129.7,245.6 134.4,238.4 141.6,233.7 150.0,232.0 158.4,233.7 165.6,238.4 170.3,245.6\" fill=\"#5b3a29\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"hat_crown\" data-rank=\"4\" data-source=\"geometry\" points=\"162.0,238.0 160.4,244.0 156.0,248.4 150.0,250.0 144.0,248.4 139.6,244.0 138.0,238.0 139.6,232.0 144.0,227.6 150.0,226.0 156.0,227.6 160.4,232.0\" fill=\"#7a4a30\" stroke=\"#444\" stroke-width=\"1\"/>\n<polygon data-part=\"prop\" data-rank=\"5\" data-source=\"geometry\" points=\"264.0,265.0 266.4,270.8 272.6,271.2 267.8,275.2 269.3,281.3 264.0,278.0 258.7,281.3 260.2,275.2 255.4,271.2 261.6,270.8\" fill=\"#d4a017\" stroke=\"#444\" stroke-width=\"1\"/>\n</svg>"
   }
  ],
  "brim_coverage": {
@@ -1172,5 +2514,44 @@
    "covering_hand": "left_arm"
   }
  },
- "source_note": "Each layer-table rank lists its source: 'geometry' = depth sample at the forearm crossing, 'constraint' = per-segment acyclic ordering constraint, 'static' = fixed background depth. Original pose values are kept in the audit block."
+ "source_note": "Each layer-table rank lists its source: 'geometry' = depth sample at the forearm crossing, 'constraint' = per-segment acyclic ordering constraint, 'static' = fixed background depth. Original pose values are kept in the audit block.",
+ "binding": {
+  "direction": "left",
+  "policy": "keep_inner_brush",
+  "solid_marks": [],
+  "handprints_remain_ghosts": true,
+  "folded_mockup": {
+   "ok": true,
+   "detail": "\u6298\u9875\u987a\u5e8f\u4e0e\u900f\u5f71\u4f4d\u7f6e\u5747\u4e0e\u5b9e\u4f53\u6298\u9875\u6837\u56fe\u4e00\u81f4",
+   "expected_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "actual_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "mislayerings": []
+  }
+ }
 }

@@ -86,6 +86,33 @@
       </div>
     </div>
     <div class="box">
+      <h2>装订与页侧透印（前后封套印）</h2>
+      <div class="row">
+        <label>装订方向 <select id="bindDir">
+          <option value="left">左装订</option>
+          <option value="right">右装订</option>
+        </select></label>
+        <label>套色策略 <select id="ghostPolicy">
+          <option value="keep_inner_brush">保住内封淡印原笔</option>
+          <option value="suppress_cover_type">压住封面透到里页的字</option>
+        </select></label>
+      </div>
+      <div class="row">
+        <button id="bakeBtn">透影烘进封面（固定套色）</button>
+        <button id="foldBtn">核对实体折页样图</button>
+        <button id="recheckBtn">页侧透印补证（仅剩一次）</button>
+      </div>
+      <div class="row">
+        <label>姿态对照参考帧
+          <input id="refFrame" type="number" min="0" value="3"
+                 style="width:64px"></label>
+        <button id="matchBtn">逐格对照骨架姿态</button>
+        <button id="gestureBtn">判定装订后翻出的手势</button>
+      </div>
+      <div class="row"><button id="triageBtn">页侧透印优先级 / 期限</button></div>
+      <pre id="bindingOut">（切换装订方向会重算透影；隔页手印始终保持淡影，不会烘成实体。）</pre>
+    </div>
+    <div class="box">
       <h2>同一放映格的两次换层</h2>
       <div class="row">
         <label>裁决 <select id="policy">
@@ -134,7 +161,7 @@ function render() {
   $("framePill").textContent = "帧 " + f.frame + " · " + (f.pose.note || "");
   const img = new Image();
   img.onload = () => { ctx.clearRect(0,0,400,400); ctx.drawImage(img,0,0);
-    drawCrossMarker(f); drawGripMarkers(f); };
+    drawCrossMarker(f); drawGripMarkers(f); drawGhosts(f); };
   img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(f.svg);
   const tb = $("layerTable").querySelector("tbody");
   tb.innerHTML = "";
@@ -153,6 +180,12 @@ function render() {
        前=${s.front} 后=${s.back}<br><span class="muted">${s.reason}</span></div>`)
       .join("")
     : "暂无动作段；拖臂交叉后自动生成。";
+  if (state.binding) {
+    $("bindDir").value = state.binding.direction;
+    $("ghostPolicy").value = state.binding.policy;
+    $("recheckBtn").textContent =
+      "页侧透印补证（剩余 " + state.binding.rechecks_remaining + " 次）";
+  }
 }
 
 function drawCrossMarker(f) {
@@ -170,6 +203,73 @@ function drawGripMarkers(f) {
     ctx.fillText(label,pt[0]+6,pt[1]-6);
   });
 }
+
+// ---- page-side show-through (页侧透印) --------------------------------
+function drawGhosts(f) {
+  // Ghosts are already emitted inside the SVG beneath every solid layer;
+  // this only outlines handprint skeletons so the animator can read the
+  // reference pose behind the show-through.
+  (f.ghosts || []).forEach(g => {
+    if (g.kind !== "handprint") return;
+    ctx.save();
+    ctx.strokeStyle = g.baked ? "#b4231f" : "rgba(125,90,72,.7)";
+    ctx.setLineDash([5,4]); ctx.lineWidth = 1.5;
+    ctx.beginPath();
+    g.points.forEach(([x,y],i) => i ? ctx.lineTo(x,y) : ctx.moveTo(x,y));
+    ctx.closePath(); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = "rgba(125,90,72,.75)"; ctx.font = "10px sans-serif";
+    ctx.fillText("透影·" + (g.part_id || g.mark_id), g.points[0][0]+4,
+                 g.points[0][1]-4);
+    ctx.restore();
+  });
+}
+
+function postJson(url, body) {
+  return fetch(url, {method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body: JSON.stringify(body)}).then(r => r.json());
+}
+function showBinding(d) { $("bindingOut").textContent = JSON.stringify(d, null, 1); }
+
+$("bindDir").onchange = async e => {
+  const d = await postJson("/api/binding-direction",
+                           {direction: e.target.value});
+  if (d.ok) { state = d.state; render(); showBinding(d.record); }
+  else alert("切换被拒绝: " + d.error);
+};
+$("ghostPolicy").onchange = async e => {
+  const d = await postJson("/api/show-through-policy",
+                           {policy: e.target.value});
+  if (d.ok) { state = d.state; render(); showBinding(d.record); }
+};
+$("bakeBtn").onclick = async () => {
+  const d = await postJson("/api/bake-cover", {});
+  if (d.ok) { state = d.state; render(); showBinding(d.record); }
+};
+$("foldBtn").onclick = async () => {
+  const d = await (await fetch("/api/folded-mockup", {method:"POST"})).json();
+  showBinding(d);
+};
+$("recheckBtn").onclick = async () => {
+  const d = await postJson("/api/recheck", {});
+  if (d.ok) showBinding(d);
+  else alert(d.error);
+};
+$("matchBtn").onclick = async () => {
+  const d = await postJson("/api/match-pose", {
+    reference_frame: +$("refFrame").value, current_frame: frame});
+  showBinding(d);
+};
+$("gestureBtn").onclick = async () => {
+  const d = await postJson("/api/revealed-gesture",
+                           {policy: $("policy").value});
+  showBinding(d);
+};
+$("triageBtn").onclick = async () => {
+  const d = await (await fetch("/api/triage")).json();
+  showBinding(d);
+};
 
 // ---- drag an arm wrist across the torso -------------------------------
 let dragArm = null;
